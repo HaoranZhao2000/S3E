@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+configs/api_keys.yaml
+.DS_Store
+/data/downloads/
+/outputs/
+/runs/
+/slurm_logs/
+*.safetensors
