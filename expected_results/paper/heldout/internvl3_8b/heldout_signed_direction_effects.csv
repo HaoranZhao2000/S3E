@@ -1,0 +1,5 @@
+intervention_design,alpha,direction_type,n_source_items,mean_signed_margin_change,ci_low_95_signed_margin_change,ci_high_95_signed_margin_change,mean_margin_damage,ci_low_95_margin_damage,ci_high_95_margin_damage
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,stress_pc1,500,-1.668375,-1.7186929687499999,-1.6163093750000002,1.668375,1.6163093750000002,1.7186929687499999
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,preserve_pc1,500,-0.21578125,-0.22415625,-0.2069984375,0.21578125,0.2069984375,0.22415625
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,lexical_pc1,500,-0.9838125,-1.02428203125,-0.94121640625,0.9838125,0.94121640625,1.02428203125
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,random,500,-0.018489583333333337,-0.021125,-0.015895052083333337,0.018489583333333337,0.015895052083333337,0.021125

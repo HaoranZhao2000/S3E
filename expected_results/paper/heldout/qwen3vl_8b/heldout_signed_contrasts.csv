@@ -1,0 +1,4 @@
+intervention_design,alpha,control_direction,n_source_items,stress_minus_control_margin_damage,ci_low_95,ci_high_95,pct_items_stress_more_damaging
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,random,500,2.0053541666666663,1.9492273437499998,2.0603742187500003,0.996
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,preserve_pc1,500,3.59784375,3.50633515625,3.6815,0.996
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2,1.0,lexical_pc1,500,2.118375,2.0385921875,2.1931343749999996,0.964

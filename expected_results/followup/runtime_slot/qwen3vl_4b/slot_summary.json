@@ -1,0 +1,98 @@
+[
+  {
+    "cohort": "all",
+    "caption": "positive_caption",
+    "n_items": 1000,
+    "mean_pA": 0.5906387934663729,
+    "pA_ci": [
+      0.5632061712518153,
+      0.6179455524277803
+    ],
+    "non_AB_first_token_rate": 0.0,
+    "non_AB_ci": [
+      0.0,
+      0.0
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.48016407404704514,
+      "ci_low": 0.4253350606032652,
+      "ci_high": 0.533260972354612,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "all",
+    "caption": "stress_caption",
+    "n_items": 1000,
+    "mean_pA": 0.11226328108700738,
+    "pA_ci": [
+      0.09960883081960398,
+      0.12544890716386348
+    ],
+    "non_AB_first_token_rate": 0.002,
+    "non_AB_ci": [
+      0.0,
+      0.0050608569295579366
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.12103109371010681,
+      "ci_low": 0.05584056179155782,
+      "ci_high": 0.18840939238952864,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "positive_caption",
+    "n_items": 950,
+    "mean_pA": 0.6007446943212157,
+    "pA_ci": [
+      0.572259127907573,
+      0.6273827033611536
+    ],
+    "non_AB_first_token_rate": 0.0,
+    "non_AB_ci": [
+      0.0,
+      0.0
+    ],
+    "n_images": 666,
+    "association": {
+      "n_items": 950,
+      "n_clusters": 666,
+      "spearman": 0.493505803833721,
+      "ci_low": 0.44267610830699183,
+      "ci_high": 0.542331277347821,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "stress_caption",
+    "n_items": 950,
+    "mean_pA": 0.10157998094289816,
+    "pA_ci": [
+      0.0899058177868978,
+      0.11494990214569514
+    ],
+    "non_AB_first_token_rate": 0.002105263157894737,
+    "non_AB_ci": [
+      0.0,
+      0.005291285832112978
+    ],
+    "n_images": 666,
+    "association": {
+      "n_items": 950,
+      "n_clusters": 666,
+      "spearman": 0.15226124938049748,
+      "ci_low": 0.08795053886622796,
+      "ci_high": 0.21613880729161938,
+      "valid_bootstrap": 2000
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "bootstrap_iterations": 5000,
+  "bootstrap_seed": 42,
+  "contrasts": [],
+  "definition_warning": "Preserve-anchored audit; not the paper's positive-anchor Delta_lex.",
+  "inputs": {
+    "internvl3_8b": {
+      "n_items": 7137,
+      "path": "${PROJECT_ROOT}/outputs/s3e/aaai_public/sugarcrepe/models/internvl3_8b/preserve_anchor_tophalf_14_27/preserve_anchor_layer_mean_item_scores.csv"
+    }
+  },
+  "matched_counts": {}
+}

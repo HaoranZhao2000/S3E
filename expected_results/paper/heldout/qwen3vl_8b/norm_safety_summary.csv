@@ -1,0 +1,13 @@
+target_layer,direction_type,alpha,n_rows,mean_delta_expected_margin,mean_abs_delta_expected_margin,mean_delta_A_minus_B_margin,choice_flip_rate,parse_rate,mean_relative_norm_change,max_relative_norm_change,stress_condition_effect,preserve_condition_effect,lexical_condition_effect
+32,lexical_pc1_energy_matched,0.0,1000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,lexical_pc1_energy_matched,1.0,1000,-1.33534375,4.31384375,1.10653125,0.018,1.0,0.0014443723649053006,0.007142857142857143,-1.33534375,,
+32,local_readout_gradient,0.0,1000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,local_readout_gradient,1.0,1000,-8.33534375,8.37734375,1.22196875,0.003,1.0,0.0,0.0,-8.33534375,,
+32,preserve_pc1_energy_matched,0.0,1000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,preserve_pc1_energy_matched,1.0,1000,3.3600078125,3.3645078125,-0.0297578125,0.0,1.0,0.0017173338002837051,0.0070921985815602835,3.3600078125,,
+32,random_energy_matched,0.0,3000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,random_energy_matched,1.0,3000,-0.00010416666666666667,1.0012083333333333,0.8138125,0.0016666666666666668,1.0,-0.00027680979710254715,0.0070921985815602835,-0.00010416666666666667,,
+32,stress_orthogonal_local_readout,0.0,1000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,stress_orthogonal_local_readout,1.0,1000,-1.36659375,1.38384375,0.34946875,0.002,1.0,0.0005082331574003664,0.007042253521126761,-1.36659375,,
+32,stress_pc1,0.0,1000,0.0,0.0,0.0,0.0,1.0,,-inf,0.0,,
+32,stress_pc1,1.0,1000,-1.98409375,2.27721875,2.20646875,0.005,1.0,0.0005704543734575648,0.007042253521126761,-1.98409375,,

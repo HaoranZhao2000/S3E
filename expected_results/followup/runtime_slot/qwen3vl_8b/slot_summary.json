@@ -1,0 +1,194 @@
+[
+  {
+    "cohort": "all",
+    "caption": "positive_caption",
+    "n_items": 1000,
+    "mean_pA": 0.9658338599148043,
+    "pA_ci": [
+      0.9571286669747084,
+      0.9736142302307857
+    ],
+    "non_AB_first_token_rate": 0.0,
+    "non_AB_ci": [
+      0.0,
+      0.0
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.41402331946946436,
+      "ci_low": 0.3537871935800036,
+      "ci_high": 0.4712933391864131,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.4104642411757667,
+      "ci_low": 0.35014945938304426,
+      "ci_high": 0.4683970925512572,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "all",
+    "caption": "stress_caption",
+    "n_items": 1000,
+    "mean_pA": 0.6612921750722122,
+    "pA_ci": [
+      0.6384437123633422,
+      0.6834494820087964
+    ],
+    "non_AB_first_token_rate": 0.072,
+    "non_AB_ci": [
+      0.05527514297324889,
+      0.08958404019313583
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.08587838781143221,
+      "ci_low": 0.02317684796206286,
+      "ci_high": 0.14285777264787164,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.08502397921819752,
+      "ci_low": 0.022825096878828572,
+      "ci_high": 0.14261738155682846,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "positive_caption",
+    "n_items": 927,
+    "mean_pA": 0.9695734189560561,
+    "pA_ci": [
+      0.9616334362767672,
+      0.9768150061040244
+    ],
+    "non_AB_first_token_rate": 0.0,
+    "non_AB_ci": [
+      0.0,
+      0.0
+    ],
+    "n_images": 652,
+    "association": {
+      "n_items": 927,
+      "n_clusters": 652,
+      "spearman": 0.4242145226706624,
+      "ci_low": 0.36465898055675094,
+      "ci_high": 0.4851325037475963,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 927,
+      "n_clusters": 652,
+      "spearman": 0.4209185280758692,
+      "ci_low": 0.35967510163582894,
+      "ci_high": 0.4801322531883809,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "stress_caption",
+    "n_items": 927,
+    "mean_pA": 0.6427034127745355,
+    "pA_ci": [
+      0.6189532839698328,
+      0.6645874063319352
+    ],
+    "non_AB_first_token_rate": 0.07659115426105717,
+    "non_AB_ci": [
+      0.05957320162107396,
+      0.09502774363686264
+    ],
+    "n_images": 652,
+    "association": {
+      "n_items": 927,
+      "n_clusters": 652,
+      "spearman": 0.12699205482404455,
+      "ci_low": 0.06473570226906893,
+      "ci_high": 0.1890893684524804,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 927,
+      "n_clusters": 652,
+      "spearman": 0.12718192359735542,
+      "ci_low": 0.06555674097106454,
+      "ci_high": 0.1880551018774895,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "fresh_strict",
+    "caption": "positive_caption",
+    "n_items": 928,
+    "mean_pA": 0.9696060555497719,
+    "pA_ci": [
+      0.9617639071170093,
+      0.9770926041150076
+    ],
+    "non_AB_first_token_rate": 0.0,
+    "non_AB_ci": [
+      0.0,
+      0.0
+    ],
+    "n_images": 653,
+    "association": {
+      "n_items": 928,
+      "n_clusters": 653,
+      "spearman": 0.42411367099910297,
+      "ci_low": 0.36326860993700444,
+      "ci_high": 0.48388259714240234,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 928,
+      "n_clusters": 653,
+      "spearman": 0.42080302333429037,
+      "ci_low": 0.3594607790754143,
+      "ci_high": 0.4790432142051571,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "fresh_strict",
+    "caption": "stress_caption",
+    "n_items": 928,
+    "mean_pA": 0.6430883752152808,
+    "pA_ci": [
+      0.620951284958635,
+      0.6649821936185278
+    ],
+    "non_AB_first_token_rate": 0.07650862068965517,
+    "non_AB_ci": [
+      0.059731216667643444,
+      0.0955429761321481
+    ],
+    "n_images": 653,
+    "association": {
+      "n_items": 928,
+      "n_clusters": 653,
+      "spearman": 0.12734316807962828,
+      "ci_low": 0.0659550971618588,
+      "ci_high": 0.1881047733611928,
+      "valid_bootstrap": 2000
+    },
+    "historical_cache_association": {
+      "n_items": 928,
+      "n_clusters": 653,
+      "spearman": 0.12752761810045293,
+      "ci_low": 0.06574941184417124,
+      "ci_high": 0.18962548977634125,
+      "valid_bootstrap": 2000
+    }
+  }
+]

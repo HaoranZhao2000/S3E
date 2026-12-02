@@ -1,0 +1,88 @@
+subset_path: data/s3e/aaai_public/frozen_by_dataset/sugarcrepe/s3e_aaai_sugarcrepe_seed42.jsonl
+e1_behavior_path: outputs/paper/sugarcrepe/models/internvl3_8b/e1_behavior_baseline/internvl3_8b/behavior_normalized.jsonl
+e4_output_dir: outputs/paper/sugarcrepe/models/internvl3_8b/e4_layer_direction_structure
+output_dir: outputs/paper/sugarcrepe/models/internvl3_8b/patching
+seed: 42
+model:
+  model_alias: internvl3_8b
+  adapter_type: generative_mllm
+  model_name_or_path: OpenGVLab/InternVL3-8B-hf
+  device: cuda
+  dtype: bfloat16
+  do_sample: false
+  max_new_tokens: 4
+  model_family: internvl3
+probe:
+  prompt_version: ab_forced_choice_decision_v1
+  template: 'Which caption better matches the image? Answer only A or B.
+
+    A: "{caption_A}"
+
+    B: "{caption_B}"
+
+    '
+conditions:
+  structured_stress_original:
+    enabled: true
+    caption_A: positive
+    caption_B: stress
+    expected_choice: A
+    treat_as_accuracy: true
+  structured_stress_swapped:
+    enabled: true
+    caption_A: stress
+    caption_B: positive
+    expected_choice: B
+    treat_as_accuracy: true
+  preserve_original:
+    enabled: true
+    caption_A: positive
+    caption_B: preserve
+    expected_choice: null
+    treat_as_accuracy: false
+  preserve_swapped:
+    enabled: true
+    caption_A: preserve
+    caption_B: positive
+    expected_choice: null
+    treat_as_accuracy: false
+  lexical_original:
+    enabled: true
+    caption_A: positive
+    caption_B: lexical_control
+    expected_choice: null
+    treat_as_accuracy: false
+  lexical_swapped:
+    enabled: true
+    caption_A: lexical_control
+    caption_B: positive
+    expected_choice: null
+    treat_as_accuracy: false
+samples:
+  primary_group: strict_correct
+  max_samples: 500
+intervention:
+  target_layer: null
+  alpha_values:
+  - 0.0
+  - 0.5
+  - 1.0
+  batch_size: 2
+  patch_types:
+  - same_item_preserve
+  - shuffled_preserve
+  - identity_surface
+  - random_norm_matched
+  - noop
+analysis:
+  bootstrap_samples: 1000
+aaai_public:
+  source: sugarcrepe
+  pooled_across_datasets: false
+  layer_selection_source: public_e4_discovery
+  control_audit_method: codex_structural_exact_content_v1
+  independent_human_annotation: false
+  model_alias: internvl3_8b
+  model_family: internvl3
+  replication_axis: cross_family
+  reference_model_alias: qwen3vl_4b

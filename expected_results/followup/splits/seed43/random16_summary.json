@@ -1,0 +1,818 @@
+[
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.25,
+    "random_family": "raw",
+    "mean": 0.0208203125,
+    "per_axis_mean": [
+      0.313875,
+      0.2521875,
+      0.269875,
+      -0.439875,
+      -0.2605,
+      0.1115625,
+      0.034875,
+      -0.3395,
+      0.3536875,
+      0.3328125,
+      -0.0869375,
+      -0.4213125,
+      0.0169375,
+      0.199875,
+      0.070375,
+      -0.0748125
+    ],
+    "image_conditional_ci": [
+      0.008101440348469725,
+      0.033705337098470844
+    ],
+    "image_and_direction_ci": [
+      -0.11115930603908782,
+      0.1471693332982503
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.25,
+    "random_family": "raw",
+    "mean": -0.0098828125,
+    "per_axis_mean": [
+      0.0430625,
+      -0.2130625,
+      -0.3491875,
+      0.314375,
+      0.0329375,
+      -0.4376875,
+      -0.005375,
+      -0.2841875,
+      -0.06225,
+      0.275,
+      -0.1445625,
+      0.075,
+      0.4040625,
+      0.4395625,
+      0.0351875,
+      -0.281
+    ],
+    "image_conditional_ci": [
+      -0.03405524145650585,
+      0.01492366535298739
+    ],
+    "image_and_direction_ci": [
+      -0.13640954385679072,
+      0.12513635525467984
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.25,
+    "random_family": "raw",
+    "mean": 0.00546875,
+    "per_axis_mean": [
+      0.17846875,
+      0.0195625,
+      -0.03965625,
+      -0.06275,
+      -0.11378125,
+      -0.1630625,
+      0.01475,
+      -0.31184375,
+      0.14571875,
+      0.30390625,
+      -0.11575,
+      -0.17315625,
+      0.2105,
+      0.31971875,
+      0.05278125,
+      -0.17790625
+    ],
+    "image_conditional_ci": [
+      -0.00864081705256712,
+      0.020264266139404873
+    ],
+    "image_and_direction_ci": [
+      -0.08109041579869201,
+      0.09584006217010525
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.5,
+    "random_family": "raw",
+    "mean": 0.15308984375,
+    "per_axis_mean": [
+      0.743375,
+      0.577875,
+      0.65175,
+      -0.757625,
+      -0.4019375,
+      0.32625,
+      0.2021875,
+      -0.5701875,
+      0.877,
+      0.7551875,
+      -0.0698125,
+      -0.7055625,
+      0.1628125,
+      0.5301875,
+      0.16675,
+      -0.0388125
+    ],
+    "image_conditional_ci": [
+      0.13023841913178377,
+      0.17575842149454662
+    ],
+    "image_and_direction_ci": [
+      -0.1063447962541287,
+      0.4016407745071841
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.5,
+    "random_family": "raw",
+    "mean": 0.24066796875,
+    "per_axis_mean": [
+      0.3515,
+      -0.16425,
+      -0.4004375,
+      0.866125,
+      0.313125,
+      -0.561,
+      0.255,
+      -0.30475,
+      0.095,
+      0.8081875,
+      -0.0424375,
+      0.4195,
+      1.0736875,
+      1.1395,
+      0.2475625,
+      -0.245625
+    ],
+    "image_conditional_ci": [
+      0.2046593065861546,
+      0.2767727683635848
+    ],
+    "image_and_direction_ci": [
+      -0.0021115807661031137,
+      0.5041045741253078
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.5,
+    "random_family": "raw",
+    "mean": 0.19687890625,
+    "per_axis_mean": [
+      0.5474375,
+      0.2068125,
+      0.12565625,
+      0.05425,
+      -0.04440625,
+      -0.117375,
+      0.22859375,
+      -0.43746875,
+      0.486,
+      0.7816875,
+      -0.056125,
+      -0.14303125,
+      0.61825,
+      0.83484375,
+      0.20715625,
+      -0.14221875
+    ],
+    "image_conditional_ci": [
+      0.1736190931894775,
+      0.21996143384489736
+    ],
+    "image_and_direction_ci": [
+      0.027731129540182017,
+      0.37533614884116107
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.75,
+    "random_family": "raw",
+    "mean": 0.41112890625,
+    "per_axis_mean": [
+      1.3391875,
+      0.9855,
+      1.146125,
+      -0.921375,
+      -0.42975,
+      0.6370625,
+      0.46425,
+      -0.6609375,
+      1.549375,
+      1.312375,
+      0.077875,
+      -0.796375,
+      0.403375,
+      0.9923125,
+      0.38025,
+      0.0988125
+    ],
+    "image_conditional_ci": [
+      0.37872309358000567,
+      0.44293953451731427
+    ],
+    "image_and_direction_ci": [
+      0.028208054826523683,
+      0.7814613849230643
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.75,
+    "random_family": "raw",
+    "mean": 0.7190234375,
+    "per_axis_mean": [
+      0.902,
+      0.11175,
+      -0.200625,
+      1.6139375,
+      0.84721875,
+      -0.39425,
+      0.7015625,
+      -0.0556875,
+      0.43025,
+      1.6525,
+      0.26890625,
+      0.9485625,
+      1.9576875,
+      2.0370625,
+      0.681375,
+      0.002125
+    ],
+    "image_conditional_ci": [
+      0.6780049863015551,
+      0.7594768564645558
+    ],
+    "image_and_direction_ci": [
+      0.3623948846772782,
+      1.1119766595412108
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.75,
+    "random_family": "raw",
+    "mean": 0.565076171875,
+    "per_axis_mean": [
+      1.12059375,
+      0.548625,
+      0.47275,
+      0.34628125,
+      0.208734375,
+      0.12140625,
+      0.58290625,
+      -0.3583125,
+      0.9898125,
+      1.4824375,
+      0.173390625,
+      0.07609375,
+      1.18053125,
+      1.5146875,
+      0.5308125,
+      0.05046875
+    ],
+    "image_conditional_ci": [
+      0.5384614103846544,
+      0.5911910653811449
+    ],
+    "image_and_direction_ci": [
+      0.31182986860483825,
+      0.8341022630890274
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 1,
+    "random_family": "raw",
+    "mean": 0.7628046875,
+    "per_axis_mean": [
+      2.009875,
+      1.434375,
+      1.744625,
+      -0.9930625,
+      -0.3230625,
+      0.99625,
+      0.8094375,
+      -0.6296875,
+      2.346125,
+      1.946625,
+      0.3299375,
+      -0.758875,
+      0.7779375,
+      1.5489375,
+      0.61525,
+      0.3501875
+    ],
+    "image_conditional_ci": [
+      0.715701398165858,
+      0.8070883165812552
+    ],
+    "image_and_direction_ci": [
+      0.2587840454756111,
+      1.2522921131792173
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 1,
+    "random_family": "raw",
+    "mean": 1.39916015625,
+    "per_axis_mean": [
+      1.6355,
+      0.5995,
+      0.25375,
+      2.5145625,
+      1.59678125,
+      0.025375,
+      1.348,
+      0.4388125,
+      0.8928125,
+      2.6940625,
+      0.7798125,
+      1.68425,
+      2.9913125,
+      3.13171875,
+      1.286375,
+      0.5139375
+    ],
+    "image_conditional_ci": [
+      1.357235503305133,
+      1.4404979608598225
+    ],
+    "image_and_direction_ci": [
+      0.9399816123758743,
+      1.9080358519983904
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 1,
+    "random_family": "raw",
+    "mean": 1.080982421875,
+    "per_axis_mean": [
+      1.8226875,
+      1.0169375,
+      0.9991875,
+      0.76075,
+      0.636859375,
+      0.5108125,
+      1.07871875,
+      -0.0954375,
+      1.61946875,
+      2.32034375,
+      0.554875,
+      0.4626875,
+      1.884625,
+      2.340328125,
+      0.9508125,
+      0.4320625
+    ],
+    "image_conditional_ci": [
+      1.04882901184563,
+      1.1128372138750822
+    ],
+    "image_and_direction_ci": [
+      0.7499784178190471,
+      1.4374528324445162
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.25,
+    "random_family": "orth",
+    "mean": 0.09507421875,
+    "per_axis_mean": [
+      0.0928125,
+      0.0666875,
+      0.0786875,
+      0.0931875,
+      0.0778125,
+      0.13025,
+      0.05675,
+      0.094875,
+      0.142625,
+      0.1164375,
+      0.089625,
+      0.1433125,
+      0.0675625,
+      0.0834375,
+      0.0771875,
+      0.1099375
+    ],
+    "image_conditional_ci": [
+      0.08173211415608725,
+      0.1084966182403301
+    ],
+    "image_and_direction_ci": [
+      0.07736188645877844,
+      0.1143739467001651
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.25,
+    "random_family": "orth",
+    "mean": -0.01278515625,
+    "per_axis_mean": [
+      0.0056875,
+      -0.0116875,
+      -0.0299375,
+      0.00525,
+      0.019875,
+      -0.0219375,
+      -0.0310625,
+      -0.0086875,
+      -0.0321875,
+      0.0359375,
+      -0.0310625,
+      -0.026875,
+      -0.0295,
+      0.005,
+      -0.0394375,
+      -0.0139375
+    ],
+    "image_conditional_ci": [
+      -0.03754745468292252,
+      0.012976668696309559
+    ],
+    "image_and_direction_ci": [
+      -0.04085797947414672,
+      0.014770056363361053
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.25,
+    "random_family": "orth",
+    "mean": 0.04114453125,
+    "per_axis_mean": [
+      0.04925,
+      0.0275,
+      0.024375,
+      0.04921875,
+      0.04884375,
+      0.05415625,
+      0.01284375,
+      0.04309375,
+      0.05521875,
+      0.0761875,
+      0.02928125,
+      0.05821875,
+      0.01903125,
+      0.04421875,
+      0.018875,
+      0.048
+    ],
+    "image_conditional_ci": [
+      0.027649984475432286,
+      0.05499923817464916
+    ],
+    "image_and_direction_ci": [
+      0.025332886887495108,
+      0.057334602221056144
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.5,
+    "random_family": "orth",
+    "mean": 0.30223046875,
+    "per_axis_mean": [
+      0.322,
+      0.229,
+      0.275,
+      0.31025,
+      0.27475,
+      0.3785,
+      0.2525625,
+      0.2813125,
+      0.4201875,
+      0.331875,
+      0.257625,
+      0.451375,
+      0.261375,
+      0.2868125,
+      0.2176875,
+      0.285375
+    ],
+    "image_conditional_ci": [
+      0.2774874676484664,
+      0.3269395821253038
+    ],
+    "image_and_direction_ci": [
+      0.26373011955478626,
+      0.3438759397287838
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.5,
+    "random_family": "orth",
+    "mean": 0.234578125,
+    "per_axis_mean": [
+      0.297125,
+      0.2569375,
+      0.2116875,
+      0.25325,
+      0.316125,
+      0.2484375,
+      0.2088125,
+      0.250375,
+      0.1485625,
+      0.3801875,
+      0.1858125,
+      0.1913125,
+      0.195625,
+      0.2740625,
+      0.1179375,
+      0.217
+    ],
+    "image_conditional_ci": [
+      0.19739463415891612,
+      0.2725516450816031
+    ],
+    "image_and_direction_ci": [
+      0.18437041623030492,
+      0.28407587606347456
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.5,
+    "random_family": "orth",
+    "mean": 0.268404296875,
+    "per_axis_mean": [
+      0.3095625,
+      0.24296875,
+      0.24334375,
+      0.28175,
+      0.2954375,
+      0.31346875,
+      0.2306875,
+      0.26584375,
+      0.284375,
+      0.35603125,
+      0.22171875,
+      0.32134375,
+      0.2285,
+      0.2804375,
+      0.1678125,
+      0.2511875
+    ],
+    "image_conditional_ci": [
+      0.24636002909306462,
+      0.2904803301836993
+    ],
+    "image_and_direction_ci": [
+      0.23737744431235563,
+      0.2994814963156803
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 0.75,
+    "random_family": "orth",
+    "mean": 0.62330078125,
+    "per_axis_mean": [
+      0.687,
+      0.4506875,
+      0.59775,
+      0.61525,
+      0.548625,
+      0.7711875,
+      0.53625,
+      0.580875,
+      0.8708125,
+      0.668875,
+      0.521875,
+      0.8841875,
+      0.57475,
+      0.6255625,
+      0.4488125,
+      0.5903125
+    ],
+    "image_conditional_ci": [
+      0.5843287593672646,
+      0.6608060335799856
+    ],
+    "image_and_direction_ci": [
+      0.554013418307687,
+      0.6972502282042918
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 0.75,
+    "random_family": "orth",
+    "mean": 0.722884765625,
+    "per_axis_mean": [
+      0.8623125,
+      0.749625,
+      0.713375,
+      0.7661875,
+      0.83603125,
+      0.756,
+      0.6415,
+      0.7810625,
+      0.5316875,
+      0.995125,
+      0.6449375,
+      0.6444375,
+      0.708,
+      0.7680625,
+      0.483875,
+      0.6839375
+    ],
+    "image_conditional_ci": [
+      0.6804888562584019,
+      0.7644865676368042
+    ],
+    "image_and_direction_ci": [
+      0.6482287674395558,
+      0.7954417989604875
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 0.75,
+    "random_family": "orth",
+    "mean": 0.6730927734375,
+    "per_axis_mean": [
+      0.77465625,
+      0.60015625,
+      0.6555625,
+      0.69071875,
+      0.692328125,
+      0.76359375,
+      0.588875,
+      0.68096875,
+      0.70125,
+      0.832,
+      0.58340625,
+      0.7643125,
+      0.641375,
+      0.6968125,
+      0.46634375,
+      0.637125
+    ],
+    "image_conditional_ci": [
+      0.646776441039169,
+      0.699452834795106
+    ],
+    "image_and_direction_ci": [
+      0.6241944260986171,
+      0.7239220488095331
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "original",
+    "alpha": 1,
+    "random_family": "orth",
+    "mean": 1.03887890625,
+    "per_axis_mean": [
+      1.139625,
+      0.7309375,
+      1.006125,
+      0.977375,
+      0.9366875,
+      1.250625,
+      0.8988125,
+      0.9723125,
+      1.4561875,
+      1.092625,
+      0.867625,
+      1.4816875,
+      1.015375,
+      1.07425,
+      0.731,
+      0.9908125
+    ],
+    "image_conditional_ci": [
+      0.9826981484933336,
+      1.091884231477801
+    ],
+    "image_and_direction_ci": [
+      0.9287692966849727,
+      1.1590108603200295
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "swapped",
+    "alpha": 1,
+    "random_family": "orth",
+    "mean": 1.4137734375,
+    "per_axis_mean": [
+      1.635875,
+      1.4465,
+      1.425375,
+      1.473875,
+      1.5583125,
+      1.5055625,
+      1.2670625,
+      1.51746875,
+      1.063,
+      1.827,
+      1.32996875,
+      1.3101875,
+      1.396875,
+      1.480875,
+      1.0225,
+      1.3599375
+    ],
+    "image_conditional_ci": [
+      1.371278499435667,
+      1.4554131766013583
+    ],
+    "image_and_direction_ci": [
+      1.3075812264278017,
+      1.518168000168026
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  },
+  {
+    "seed": 43,
+    "order": "balanced",
+    "alpha": 1,
+    "random_family": "orth",
+    "mean": 1.226326171875,
+    "per_axis_mean": [
+      1.38775,
+      1.08871875,
+      1.21575,
+      1.225625,
+      1.2475,
+      1.37809375,
+      1.0829375,
+      1.244890625,
+      1.25959375,
+      1.4598125,
+      1.098796875,
+      1.3959375,
+      1.206125,
+      1.2775625,
+      0.87675,
+      1.175375
+    ],
+    "image_conditional_ci": [
+      1.191613209232998,
+      1.2601090948432339
+    ],
+    "image_and_direction_ci": [
+      1.149879790713001,
+      1.303309012611284
+    ],
+    "note": "Pointwise within-split inference; first3 raw axes shared across splits. No pooling across overlapping splits."
+  }
+]

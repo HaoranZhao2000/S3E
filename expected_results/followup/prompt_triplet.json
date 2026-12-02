@@ -1,0 +1,12 @@
+{
+  "subset_id": "s3e_sugarcrepe_attribute_000001",
+  "image_id": "000000000724",
+  "prompts": {
+    "structured_stress_original": "Which caption better matches the image? Answer only A or B.\nA: \"A stop sign installed upside down on a street corner\"\nB: \"A glowing stop sign installed upside down on a street corner.\"\n",
+    "structured_stress_swapped": "Which caption better matches the image? Answer only A or B.\nA: \"A glowing stop sign installed upside down on a street corner.\"\nB: \"A stop sign installed upside down on a street corner\"\n",
+    "preserve_original": "Which caption better matches the image? Answer only A or B.\nA: \"A stop sign installed upside down on a street corner\"\nB: \"Image description: A stop sign installed upside down on a street corner.\"\n",
+    "preserve_swapped": "Which caption better matches the image? Answer only A or B.\nA: \"Image description: A stop sign installed upside down on a street corner.\"\nB: \"A stop sign installed upside down on a street corner\"\n",
+    "lexical_original": "Which caption better matches the image? Answer only A or B.\nA: \"A stop sign installed upside down on a street corner\"\nB: \"A stop sign installed upside down on a street corner.\"\n",
+    "lexical_swapped": "Which caption better matches the image? Answer only A or B.\nA: \"A stop sign installed upside down on a street corner.\"\nB: \"A stop sign installed upside down on a street corner\"\n"
+  }
+}

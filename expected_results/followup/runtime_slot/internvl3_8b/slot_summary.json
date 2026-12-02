@@ -1,0 +1,98 @@
+[
+  {
+    "cohort": "all",
+    "caption": "positive_caption",
+    "n_items": 1000,
+    "mean_pA": 0.8720173360077135,
+    "pA_ci": [
+      0.8628473856615364,
+      0.8805587995994234
+    ],
+    "non_AB_first_token_rate": 0.503,
+    "non_AB_ci": [
+      0.4665965821268744,
+      0.540962196588509
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": 0.24111279519791337,
+      "ci_low": 0.17737523877086095,
+      "ci_high": 0.3006844896512594,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "all",
+    "caption": "stress_caption",
+    "n_items": 1000,
+    "mean_pA": 0.4925770628958975,
+    "pA_ci": [
+      0.4725329459740431,
+      0.5125651998207291
+    ],
+    "non_AB_first_token_rate": 0.37,
+    "non_AB_ci": [
+      0.33832960417494773,
+      0.4031624478453199
+    ],
+    "n_images": 691,
+    "association": {
+      "n_items": 1000,
+      "n_clusters": 691,
+      "spearman": -0.32306880329135473,
+      "ci_low": -0.3804360646801171,
+      "ci_high": -0.2621269160614025,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "positive_caption",
+    "n_items": 935,
+    "mean_pA": 0.8824493237384358,
+    "pA_ci": [
+      0.8748233407964991,
+      0.8899419612680074
+    ],
+    "non_AB_first_token_rate": 0.5048128342245989,
+    "non_AB_ci": [
+      0.4668021939793671,
+      0.5419307080626868
+    ],
+    "n_images": 656,
+    "association": {
+      "n_items": 935,
+      "n_clusters": 656,
+      "spearman": 0.20434428011853414,
+      "ci_low": 0.14103636308723455,
+      "ci_high": 0.2685652707682361,
+      "valid_bootstrap": 2000
+    }
+  },
+  {
+    "cohort": "e4_strict",
+    "caption": "stress_caption",
+    "n_items": 935,
+    "mean_pA": 0.47678222184924585,
+    "pA_ci": [
+      0.45537969811748413,
+      0.4972925712941634
+    ],
+    "non_AB_first_token_rate": 0.3679144385026738,
+    "non_AB_ci": [
+      0.3347827972164211,
+      0.40312540903141364
+    ],
+    "n_images": 656,
+    "association": {
+      "n_items": 935,
+      "n_clusters": 656,
+      "spearman": -0.28984547044074893,
+      "ci_low": -0.34943028801502585,
+      "ci_high": -0.22350919629452687,
+      "valid_bootstrap": 2000
+    }
+  }
+]

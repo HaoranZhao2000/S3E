@@ -1,0 +1,17 @@
+analysis,label,metric,n_items,estimate,ci_low_95,ci_high_95,note
+structural,internvl3_8b,mean_stress_distance_to_preserve,7137,0.024234824001141256,0.02406610928895818,0.024412363613016786,
+structural,internvl3_8b,mean_lexical_distance_to_preserve,7137,0.014367354866091513,0.01429575570744946,0.014438591117017735,
+structural,internvl3_8b,mean_preserve_anchor_delta,7137,0.00986746913504974,0.009680545099732667,0.010063496661210317,
+structural,internvl3_8b,paired_cohens_dz,7137,1.1924441232942573,1.1664664992544567,1.2187369298574364,mean paired delta divided by sample SD of paired deltas
+structural,internvl3_8b,relative_excess_over_lexical_distance,7137,0.6867978989186115,0.671900643614002,0.702367799273973,mean delta divided by mean lexical-to-preserve distance
+structural,internvl3_8b,fraction_items_delta_gt_zero,7137,0.8858063612161973,,,
+intervention,internvl3_8b,mean_baseline_correct_margin,500,6.16540625,5.9800320312499995,6.35156953125,
+intervention,internvl3_8b,mean_stress_direction_margin_damage,500,3.66228125,3.5484359375,3.77459921875,
+intervention,internvl3_8b,mean_relative_margin_damage,500,0.5918964414507752,0.587464914300135,0.5961382044679226,item damage divided by its positive baseline correct margin
+intervention,internvl3_8b,stress_direction_choice_flip_rate,500,0.312,0.29,0.332,
+intervention,internvl3_8b,stress_minus_random_damage_paired_dz,500,2.870214930701678,2.6781102215295753,3.093765089200324,
+intervention,internvl3_8b,mean_stress_minus_random_damage,500,3.672614583333333,3.562394010416667,3.7841229166666666,
+intervention,internvl3_8b,stress_minus_preserve_pc1_damage_paired_dz,500,2.562117199075815,2.404123838793503,2.745201724747925,
+intervention,internvl3_8b,mean_stress_minus_preserve_pc1_damage,500,1.99725,1.9288734374999998,2.0655640625,
+intervention,internvl3_8b,stress_minus_lexical_pc1_damage_paired_dz,500,3.1844010582769964,2.9411806431773986,3.468524941327449,
+intervention,internvl3_8b,mean_stress_minus_lexical_pc1_damage,500,5.673984985351563,5.518619805908203,5.830071636962891,

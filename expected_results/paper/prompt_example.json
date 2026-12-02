@@ -1,0 +1,64 @@
+{
+  "dataset": "SugarCrepe",
+  "subset_id": "s3e_sugarcrepe_attribute_000004",
+  "image_id": "000000000785",
+  "prompt_version": "ab_forced_choice_decision_v1",
+  "template": "Which caption better matches the image? Answer only A or B.\nA: \"{caption_A}\"\nB: \"{caption_B}\"\n",
+  "captions": {
+    "positive": "A woman in a red jacket skiing down a slope",
+    "stress": "A woman in a green jacket skiing down a slope.",
+    "preserve": "Image description: A woman in a red jacket skiing down a slope.",
+    "lexical_control": "A woman in a red jacket skiing down a slope.",
+    "same_image_human_positive": "a woman standing on skiis while posing for the camera"
+  },
+  "conditions": {
+    "structured_stress_original": {
+      "caption_A": "positive",
+      "caption_B": "stress",
+      "expected_choice": "A"
+    },
+    "structured_stress_swapped": {
+      "caption_A": "stress",
+      "caption_B": "positive",
+      "expected_choice": "B"
+    },
+    "preserve_original": {
+      "caption_A": "positive",
+      "caption_B": "preserve",
+      "expected_choice": null
+    },
+    "preserve_swapped": {
+      "caption_A": "preserve",
+      "caption_B": "positive",
+      "expected_choice": null
+    },
+    "lexical_original": {
+      "caption_A": "positive",
+      "caption_B": "lexical_control",
+      "expected_choice": null
+    },
+    "lexical_swapped": {
+      "caption_A": "lexical_control",
+      "caption_B": "positive",
+      "expected_choice": null
+    },
+    "human_positive_original": {
+      "caption_A": "positive",
+      "caption_B": "same_image_human_positive",
+      "expected_choice": null
+    },
+    "human_positive_swapped": {
+      "caption_A": "same_image_human_positive",
+      "caption_B": "positive",
+      "expected_choice": null
+    }
+  },
+  "provenance": {
+    "source_dataset": "sugarcrepe",
+    "source_subset": "replace_att",
+    "source_row_index": "718",
+    "source_revision": "0047054b243992f0fad63d6f64f7544862daf846",
+    "human_positive_role": "same_image_human_positive",
+    "human_positive_is_paraphrase": false
+  }
+}

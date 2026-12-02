@@ -1,0 +1,17 @@
+{
+  "audit": {
+    "ci_criteria_pass": true,
+    "max_abs_relative_norm_change": 0.04861111111111111,
+    "noop_choice_flip_rate": 0.0,
+    "noop_margin_change_abs_max": 0.0,
+    "point_criteria_pass": true,
+    "safety_pass": true
+  },
+  "design": "source_item_heldout_e4_pc1_projection_v1",
+  "selected_layer": 32,
+  "split_counts": {
+    "discovery": 5645,
+    "evaluation": 1441
+  },
+  "status": "PASS"
+}

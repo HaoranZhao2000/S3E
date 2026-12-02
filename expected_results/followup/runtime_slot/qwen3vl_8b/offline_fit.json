@@ -1,0 +1,14 @@
+{
+  "items": 512,
+  "layer": 32,
+  "load_seconds": 0.0156322093680501,
+  "fit_seconds": [
+    1.2616799538955092,
+    1.260927777737379,
+    1.2757166856899858
+  ],
+  "peak_process_rss_bytes": 945111040,
+  "raw_getrusage_maxrss_bytes": 18568417280,
+  "memory_method": "/proc/self/status VmHWM for current exec address space; raw getrusage may inherit pre-exec parent RSS",
+  "scope": "CPU fixed-layer direction fitting incl lexical PCA; no layer search or readout-gradient fitting"
+}

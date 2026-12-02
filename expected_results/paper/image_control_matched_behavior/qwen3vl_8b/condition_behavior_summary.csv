@@ -1,0 +1,4 @@
+label,path,selected_metadata_rows,unique_item_order_rows,n_items_observed,n_complete_order_items,n_incomplete_order_items,n_original_correct,n_swapped_correct,n_strict_correct,strict_correct_rate_complete_items,n_common_complete_items,n_original_correct_common,n_swapped_correct_common,n_strict_correct_common,n_strict_correct_in_all_three
+aligned,${RUN_ROOT}/outputs/sugarcrepe/models/qwen3vl_8b/e4_layer_direction_structure/decision_state_metadata.jsonl,540792,15022,7511,7511,0,7094,7316,7025,0.9352949008121422,1000,985,995,982,56
+blank,${RUN_ROOT}/outputs/extensions/sugarcrepe/qwen3vl_8b/blank_image/e4_layer_direction_structure/decision_state_metadata.jsonl,36000,2000,1000,1000,0,153,893,123,0.123,1000,153,893,123,56
+shuffled,${RUN_ROOT}/outputs/extensions/sugarcrepe/qwen3vl_8b/shuffled_image/e4_layer_direction_structure/decision_state_metadata.jsonl,36000,2000,1000,1000,0,615,594,309,0.309,1000,615,594,309,56

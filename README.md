@@ -45,6 +45,7 @@ To reproduce the Qwen3-VL-8B fixed-band estimate on SugarCrepe, replace `smoke` 
 | Commands for all five structural runs, image controls, and held-out interventions | [Reproduction guide](REPRODUCING.md) |
 | Implementation of each paper analysis | [Code-to-paper map](CODE_TO_PAPER.md) |
 | Frozen manifests and upstream image sources | [Data guide](DATA.md) |
+| Paper figures, appendix tables and follow-up experiments | [Experiment and results index](EXPERIMENTS.md) |
 | Reference values for checking a run | [Expected results](expected_results/README.md) |
 
 ## Citation

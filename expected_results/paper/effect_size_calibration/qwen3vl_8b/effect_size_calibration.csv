@@ -1,0 +1,17 @@
+analysis,label,metric,n_items,estimate,ci_low_95,ci_high_95,note
+structural,qwen3vl_8b,mean_stress_distance_to_preserve,7086,0.04986556603119942,0.04959050166242564,0.05014236055647033,
+structural,qwen3vl_8b,mean_lexical_distance_to_preserve,7086,0.026246626746347205,0.026020350922990834,0.02648034039187343,
+structural,qwen3vl_8b,mean_preserve_anchor_delta,7086,0.023618939284852206,0.02336923530461457,0.02386476445690652,
+structural,qwen3vl_8b,paired_cohens_dz,7086,2.1939283603444517,2.1517023431492515,2.238497973164684,mean paired delta divided by sample SD of paired deltas
+structural,qwen3vl_8b,relative_excess_over_lexical_distance,7086,0.8998847552148507,0.8855102509239651,0.9143912360342162,mean delta divided by mean lexical-to-preserve distance
+structural,qwen3vl_8b,fraction_items_delta_gt_zero,7086,0.98461755574372,,,
+intervention,qwen3vl_8b,mean_baseline_correct_margin,500,12.998375,12.625590625000001,13.367003906250002,
+intervention,qwen3vl_8b,mean_stress_direction_margin_damage,500,11.97975,11.662590625,12.299271875,
+intervention,qwen3vl_8b,mean_relative_margin_damage,499,0.9298174172647924,0.9269622197088918,0.9326926133754333,item damage divided by its positive baseline correct margin
+intervention,qwen3vl_8b,stress_direction_choice_flip_rate,500,0.358,0.337,0.378,
+intervention,qwen3vl_8b,stress_minus_random_damage_paired_dz,500,3.2274669247560257,2.9896977815980894,3.513280795462105,
+intervention,qwen3vl_8b,mean_stress_minus_random_damage,500,11.9959375,11.6721296875,12.317281770833333,
+intervention,qwen3vl_8b,stress_minus_preserve_pc1_damage_paired_dz,500,3.2832963443347043,3.031578262787122,3.576307873035973,
+intervention,qwen3vl_8b,mean_stress_minus_preserve_pc1_damage,500,12.29984375,11.977551171875,12.619446484375,
+intervention,qwen3vl_8b,stress_minus_lexical_pc1_damage_paired_dz,500,3.5331953873065967,3.2342791373559985,3.879075648246131,
+intervention,qwen3vl_8b,mean_stress_minus_lexical_pc1_damage,500,15.212011962890625,14.83309602661133,15.59035517578125,

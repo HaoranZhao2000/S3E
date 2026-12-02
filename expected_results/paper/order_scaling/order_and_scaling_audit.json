@@ -1,0 +1,25 @@
+{
+  "bootstrap_iterations": 5000,
+  "bootstrap_seed": 42,
+  "contrasts": [
+    "qwen3vl_4b:qwen3vl_8b"
+  ],
+  "definition_warning": "Preserve-anchored audit; not the paper's positive-anchor Delta_lex.",
+  "inputs": {
+    "gemma3_4b": {
+      "n_items": 5733,
+      "path": "${RUN_ROOT}/outputs/compact_audit_inputs/gemma3_4b/preserve_anchor_layer_mean_item_scores.csv"
+    },
+    "qwen3vl_4b": {
+      "n_items": 7115,
+      "path": "${RUN_ROOT}/outputs/compact_audit_inputs/qwen3vl_4b/preserve_anchor_layer_mean_item_scores.csv"
+    },
+    "qwen3vl_8b": {
+      "n_items": 7086,
+      "path": "${RUN_ROOT}/outputs/sugarcrepe/models/qwen3vl_8b/preserve_anchor_tophalf_18_35/preserve_anchor_layer_mean_item_scores.csv"
+    }
+  },
+  "matched_counts": {
+    "qwen3vl_4b:qwen3vl_8b": 6913
+  }
+}

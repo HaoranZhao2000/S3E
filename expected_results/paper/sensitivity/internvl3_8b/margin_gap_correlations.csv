@@ -1,0 +1,7 @@
+gap_metric,score_scope,cohort,n_items,pearson_r,spearman_rho
+max_abs_margin_gap,original,e4_logit_stress_strict_correct,7006,0.3624176708233843,0.3546327327592994
+max_abs_margin_gap,swapped,e4_logit_stress_strict_correct,7006,0.5920471249871289,0.605071653080553
+max_abs_margin_gap,balanced,e4_logit_stress_strict_correct,7006,0.5911365250533585,0.5994855715564712
+mean_abs_margin_gap,original,e4_logit_stress_strict_correct,7006,0.49584231647285754,0.4954908017071097
+mean_abs_margin_gap,swapped,e4_logit_stress_strict_correct,7006,0.6460646237394735,0.6621923632490168
+mean_abs_margin_gap,balanced,e4_logit_stress_strict_correct,7006,0.6892199748736497,0.7009980398345292

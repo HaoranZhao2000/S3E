@@ -1,0 +1,47 @@
+{
+  "template": "Which caption better matches the image? Answer only A or B.\nA: \"{caption_A}\"\nB: \"{caption_B}\"\n",
+  "conditions": {
+    "structured_stress_original": {
+      "enabled": true,
+      "caption_A": "positive",
+      "caption_B": "stress"
+    },
+    "structured_stress_swapped": {
+      "enabled": true,
+      "caption_A": "stress",
+      "caption_B": "positive"
+    },
+    "preserve_original": {
+      "enabled": true,
+      "caption_A": "positive",
+      "caption_B": "preserve"
+    },
+    "preserve_swapped": {
+      "enabled": true,
+      "caption_A": "preserve",
+      "caption_B": "positive"
+    },
+    "lexical_original": {
+      "enabled": true,
+      "caption_A": "positive",
+      "caption_B": "lexical_control",
+      "use_sidecar_if_missing": true
+    },
+    "lexical_swapped": {
+      "enabled": true,
+      "caption_A": "lexical_control",
+      "caption_B": "positive",
+      "use_sidecar_if_missing": true
+    }
+  },
+  "datasets": {
+    "winoground": {
+      "sha256": "d21b507232b76768f9855f49e8f069422279278b46aae8366f08a62ab7e34e4e",
+      "extraction_sha256": "b0e463110f0565b407acfeeef3c3c6ee182ab115d76b299bc56e652542436fd0"
+    },
+    "sugarcrepe": {
+      "sha256": "3c7c349d5a61ecdbd8093d8b948dbd4578cb6bcffed623bb822d41856d86b055",
+      "extraction_sha256": "368a6f0e209cd19bf2a841b5a8fbc085a4e13ba5ddf7d9f89d8c178d1de8722a"
+    }
+  }
+}

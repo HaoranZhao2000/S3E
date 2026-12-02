@@ -12,7 +12,7 @@ MODELS = {
     "qwen3vl_4b": {
         "id": "Qwen/Qwen3-VL-4B-Instruct",
         "family": "qwen3_vl",
-        "datasets": {"sugarcrepe"},
+        "datasets": {"sugarcrepe", "winoground"},
         "band": list(range(18, 36)),
     },
     "qwen3vl_8b": {
@@ -24,13 +24,13 @@ MODELS = {
     "gemma3_4b": {
         "id": "google/gemma-3-4b-it",
         "family": "gemma3",
-        "datasets": {"sugarcrepe"},
+        "datasets": {"sugarcrepe", "winoground"},
         "band": list(range(17, 34)),
     },
     "internvl3_8b": {
         "id": "OpenGVLab/InternVL3-8B-hf",
         "family": "internvl3",
-        "datasets": {"sugarcrepe"},
+        "datasets": {"sugarcrepe", "winoground"},
         "band": list(range(14, 28)),
     },
 }
@@ -107,7 +107,10 @@ def configure(
     e4["e2b_output_dir"] = str(output_root / "unused_e2b")
     e4["e3_output_dir"] = str(output_root / "unused_e3")
     e4["output_dir"] = str(e4_dir)
-    e4["probe"]["layers"] = spec["band"]
+    layers = set(spec["band"])
+    if dataset == "sugarcrepe" and alias in HELDOUT and tag != "smoke":
+        layers.update(HELDOUT[alias]["candidates"])
+    e4["probe"]["layers"] = sorted(layers)
     e4["directional_metrics"]["enabled"] = False
     e4["conditions"]["random_negative_original"]["enabled"] = False
     e4["conditions"]["random_negative_swapped"]["enabled"] = False

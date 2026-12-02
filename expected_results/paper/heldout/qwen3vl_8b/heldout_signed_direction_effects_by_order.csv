@@ -1,0 +1,9 @@
+intervention_design,alpha,direction_type,n_source_items,mean_signed_margin_change,ci_low_95_signed_margin_change,ci_high_95_signed_margin_change,mean_margin_damage,ci_low_95_margin_damage,ci_high_95_margin_damage,evaluation_order
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_original,1.0,stress_pc1,500,0.174625,0.13749687500000002,0.21513124999999997,-0.174625,-0.21513124999999997,-0.13749687500000002,original
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_original,1.0,preserve_pc1,500,1.7073125,1.6625453125,1.7506921874999999,-1.7073125,-1.7506921874999999,-1.6625453125,original
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_original,1.0,lexical_pc1,500,0.3050625,0.23055781250000001,0.3749468749999999,-0.3050625,-0.3749468749999999,-0.23055781250000001,original
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_original,1.0,random,500,0.011770833333333333,0.005373958333333332,0.018208854166666667,-0.011770833333333333,-0.018208854166666667,-0.005373958333333332,original
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_swapped,1.0,stress_pc1,500,-4.2018125,-4.2917531250000005,-4.1123953125,4.2018125,4.1123953125,4.2917531250000005,swapped
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_swapped,1.0,preserve_pc1,500,1.4611875,1.424125,1.497375,-1.4611875,-1.497375,-1.424125,swapped
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_swapped,1.0,lexical_pc1,500,-0.0955,-0.1293125,-0.05987187500000001,0.0955,0.05987187500000001,0.1293125,swapped
+image_grouped_heldout_paired_residual_lexical_centered_projection_energy_matched_v2_swapped,1.0,random,500,-0.02825,-0.035854687499999996,-0.02085156250000001,0.02825,0.02085156250000001,0.035854687499999996,swapped

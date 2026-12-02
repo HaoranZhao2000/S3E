@@ -1,0 +1,1942 @@
+[
+  {
+    "dataset": "sugarcrepe",
+    "case": "blank",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 6,
+    "n_excluded": 845,
+    "n_invalid_control_items_in_aligned_cohort": 834,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.012907630096455534,
+      -0.014481582232371653,
+      -0.013694606164413594
+    ],
+    "ci95": [
+      [
+        -0.01519295017411391,
+        -0.016903101558850137,
+        -0.015992814024765368
+      ],
+      [
+        -0.010558990554890485,
+        -0.011937796471616486,
+        -0.011333131609856719
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "blank",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 6,
+    "n_excluded": 845,
+    "n_invalid_control_items_in_aligned_cohort": 834,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.0002554225470703386,
+      -0.003951931173408714,
+      -0.0021036768602395264
+    ],
+    "ci95": [
+      [
+        -0.00659981796828409,
+        -0.012906391231808811,
+        -0.009752950954073943
+      ],
+      [
+        0.005041927374046888,
+        0.005268345383228734,
+        0.004940904834569413
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 6,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "blank",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 10,
+    "n_excluded": 622,
+    "n_invalid_control_items_in_aligned_cohort": 572,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.025421860494450905,
+      -0.02826751158544873,
+      -0.026844686039949817
+    ],
+    "ci95": [
+      [
+        -0.027388982407268593,
+        -0.03018775790653393,
+        -0.028708296337021016
+      ],
+      [
+        -0.023536794842942903,
+        -0.026281556155124012,
+        -0.025023311541555262
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "blank",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 10,
+    "n_excluded": 622,
+    "n_invalid_control_items_in_aligned_cohort": 572,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.0036692338646389542,
+      -0.00759945558020263,
+      -0.005634344722420792
+    ],
+    "ci95": [
+      [
+        -0.01832719668280333,
+        -0.01679752695839852,
+        -0.017206423390016424
+      ],
+      [
+        0.009702624673955135,
+        0.0002302329038502561,
+        0.00440639265267236
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 10,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle43",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 823,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0018420719338914874,
+      -0.007519944985552469,
+      -0.002838936525830491
+    ],
+    "ci95": [
+      [
+        -0.00046611504945474473,
+        -0.009807292270012015,
+        -0.005066207139953746
+      ],
+      [
+        0.004004282844398979,
+        -0.005424664728214684,
+        -0.0007866006208017985
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle43",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 823,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0018420719338914874,
+      -0.007519944985552469,
+      -0.002838936525830491
+    ],
+    "ci95": [
+      [
+        -0.0023527776760766325,
+        -0.011490114780346315,
+        -0.006873553755916416
+      ],
+      [
+        0.00550109697107423,
+        -0.0038734712722296306,
+        0.0006748685717715518
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 980,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle43",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 823,
+    "scheme": "source_cluster",
+    "mean": [
+      0.006442559740713073,
+      0.004615028412546154,
+      0.005528794076629613
+    ],
+    "ci95": [
+      [
+        0.0038430907799112094,
+        0.0015199096785686885,
+        0.003327027205765868
+      ],
+      [
+        0.009058275881559691,
+        0.00816390618759518,
+        0.00818197083288194
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 9,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle43",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 823,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.006442559740713073,
+      0.004615028412546154,
+      0.005528794076629613
+    ],
+    "ci95": [
+      [
+        0.0022692601080052553,
+        -0.0004513014720055253,
+        0.0023149847984313965
+      ],
+      [
+        0.010815814565902462,
+        0.011230654034443427,
+        0.010730734831401294
+      ]
+    ],
+    "valid_bootstrap": 4995,
+    "bootstrap_requested": 5000,
+    "n_clusters": 18,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle43",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 32,
+    "n_excluded": 600,
+    "n_invalid_control_items_in_aligned_cohort": 558,
+    "scheme": "source_cluster",
+    "mean": [
+      -3.3898553285665384e-05,
+      -0.0030596868926704127,
+      -0.001546792722978039
+    ],
+    "ci95": [
+      [
+        -0.0013942994630127632,
+        -0.004534794871705042,
+        -0.0027709598039593313
+      ],
+      [
+        0.001338484795489819,
+        -0.0015390645343171647,
+        -0.0002821241933424956
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle43",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 32,
+    "n_excluded": 600,
+    "n_invalid_control_items_in_aligned_cohort": 558,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -3.3898553285665384e-05,
+      -0.0030596868926704127,
+      -0.001546792722978039
+    ],
+    "ci95": [
+      [
+        -0.0021255110532050806,
+        -0.0054274364901623975,
+        -0.003511548386603975
+      ],
+      [
+        0.0020413730692089294,
+        -0.0006628391590477156,
+        0.00041852166467045267
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 400,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle43",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 32,
+    "n_excluded": 600,
+    "n_invalid_control_items_in_aligned_cohort": 558,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0021270880660040348,
+      0.002473887212545378,
+      0.0023004876392747065
+    ],
+    "ci95": [
+      [
+        8.171241059642404e-05,
+        0.00043877027592316155,
+        0.0004994478831534365
+      ],
+      [
+        0.004163087768654347,
+        0.004409947324802487,
+        0.004087283824257779
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 32,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle43",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 32,
+    "n_excluded": 600,
+    "n_invalid_control_items_in_aligned_cohort": 558,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0021270880660040348,
+      0.002473887212545378,
+      0.0023004876392747065
+    ],
+    "ci95": [
+      [
+        -0.0012498715373008137,
+        -0.0008688264646408759,
+        -0.0004732207617552176
+      ],
+      [
+        0.005745159625682086,
+        0.005650978541702625,
+        0.005439804926845681
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 59,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle44",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 831,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0027259492628012943,
+      -0.006533402024465874,
+      -0.0019037263808322903
+    ],
+    "ci95": [
+      [
+        0.0004626397471632676,
+        -0.008908988732147552,
+        -0.004186708890647662
+      ],
+      [
+        0.0049764877680746646,
+        -0.004276698843533293,
+        0.00030144248576414654
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle44",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 831,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0027259492628012943,
+      -0.006533402024465874,
+      -0.0019037263808322903
+    ],
+    "ci95": [
+      [
+        -0.0013454735428534233,
+        -0.010556601349522847,
+        -0.005803512239689871
+      ],
+      [
+        0.006582434633955792,
+        -0.002663828835266682,
+        0.0017943367973152877
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 981,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle44",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 831,
+    "scheme": "source_cluster",
+    "mean": [
+      3.901794035401609e-05,
+      0.0011837731710531646,
+      0.0006113955557035903
+    ],
+    "ci95": [
+      [
+        -0.0038861845852807162,
+        -0.0008943795692175627,
+        -0.0023136580817994068
+      ],
+      [
+        0.004929061347086515,
+        0.0043556942776506475,
+        0.004401359806901642
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 7,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle44",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 831,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      3.901794035401609e-05,
+      0.0011837731710531646,
+      0.0006113955557035903
+    ],
+    "ci95": [
+      [
+        -0.0065240016207098964,
+        -0.0018229449857608416,
+        -0.004023690914942158
+      ],
+      [
+        0.008118350801981125,
+        0.00644702697172761,
+        0.006346207267294328
+      ]
+    ],
+    "valid_bootstrap": 4974,
+    "bootstrap_requested": 5000,
+    "n_clusters": 14,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle44",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 21,
+    "n_excluded": 611,
+    "n_invalid_control_items_in_aligned_cohort": 554,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.0008988661764628369,
+      -0.00296551512583622,
+      -0.0019321906511495285
+    ],
+    "ci95": [
+      [
+        -0.0022911468259878415,
+        -0.004511504705145988,
+        -0.0032258592419631238
+      ],
+      [
+        0.0004959445699817065,
+        -0.0014726006036319286,
+        -0.0006481057149539332
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle44",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 21,
+    "n_excluded": 611,
+    "n_invalid_control_items_in_aligned_cohort": 554,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -0.0008988661764628369,
+      -0.00296551512583622,
+      -0.0019321906511495285
+    ],
+    "ci95": [
+      [
+        -0.0030624794664785566,
+        -0.005432107767011621,
+        -0.003939650883224612
+      ],
+      [
+        0.0012962022250454215,
+        -0.0006633734068979557,
+        4.6553307092101687e-05
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 398,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle44",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 21,
+    "n_excluded": 611,
+    "n_invalid_control_items_in_aligned_cohort": 554,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.003507344229590325,
+      -0.001961362066919849,
+      -0.002734353148255087
+    ],
+    "ci95": [
+      [
+        -0.006734121448001436,
+        -0.0071650464834030056,
+        -0.006460195647525238
+      ],
+      [
+        -0.00031491552650724083,
+        0.0026934532458350664,
+        0.0008448716494188227
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 21,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle44",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 21,
+    "n_excluded": 611,
+    "n_invalid_control_items_in_aligned_cohort": 554,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -0.003507344229590325,
+      -0.001961362066919849,
+      -0.002734353148255087
+    ],
+    "ci95": [
+      [
+        -0.009127044029660551,
+        -0.01066959763331014,
+        -0.008862790932138936
+      ],
+      [
+        0.0018675057987446203,
+        0.0057371200183536555,
+        0.0033535823442783497
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 41,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle45",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 18,
+    "n_excluded": 833,
+    "n_invalid_control_items_in_aligned_cohort": 816,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0014527952440745932,
+      -0.008239018457234456,
+      -0.003393111606579931
+    ],
+    "ci95": [
+      [
+        -0.0009400457833580962,
+        -0.010802640300866887,
+        -0.005780338241743297
+      ],
+      [
+        0.003729748041894975,
+        -0.005830305940207724,
+        -0.0011304556905959713
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle45",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 18,
+    "n_excluded": 833,
+    "n_invalid_control_items_in_aligned_cohort": 816,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0014527952440745932,
+      -0.008239018457234456,
+      -0.003393111606579931
+    ],
+    "ci95": [
+      [
+        -0.0030146783312469793,
+        -0.012816886254725726,
+        -0.00787710380138075
+      ],
+      [
+        0.005325577825041552,
+        -0.004085040622789627,
+        0.0004271366007190886
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 996,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle45",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 18,
+    "n_excluded": 833,
+    "n_invalid_control_items_in_aligned_cohort": 816,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0039954226554578375,
+      0.0015874624843187728,
+      0.0027914425698883053
+    ],
+    "ci95": [
+      [
+        0.0016595670751663493,
+        -0.0011132132155921679,
+        0.0006539779809832049
+      ],
+      [
+        0.005888605319146484,
+        0.004106861466034771,
+        0.004716221094411694
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 15,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle45",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 18,
+    "n_excluded": 833,
+    "n_invalid_control_items_in_aligned_cohort": 816,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0039954226554578375,
+      0.0015874624843187728,
+      0.0027914425698883053
+    ],
+    "ci95": [
+      [
+        -0.00015868304143493452,
+        -0.0029941824951547377,
+        -0.0006746676236938582
+      ],
+      [
+        0.007040542243501272,
+        0.005724738670611066,
+        0.005953939431483944
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 30,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle45",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 28,
+    "n_excluded": 604,
+    "n_invalid_control_items_in_aligned_cohort": 559,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.0005911043852131677,
+      -0.0033372680805219324,
+      -0.00196418623286755
+    ],
+    "ci95": [
+      [
+        -0.0019684301159973694,
+        -0.0049248576770043635,
+        -0.0032790452892240527
+      ],
+      [
+        0.0008025213965272514,
+        -0.001841854933004307,
+        -0.0006526933753073661
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle45",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 28,
+    "n_excluded": 604,
+    "n_invalid_control_items_in_aligned_cohort": 559,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -0.0005911043852131677,
+      -0.0033372680805219324,
+      -0.00196418623286755
+    ],
+    "ci95": [
+      [
+        -0.0027534264642162633,
+        -0.005765830186130632,
+        -0.004065867532143767
+      ],
+      [
+        0.001579381768470045,
+        -0.0009038135163697495,
+        0.00010799130762740199
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 398,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle45",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 28,
+    "n_excluded": 604,
+    "n_invalid_control_items_in_aligned_cohort": 559,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0010272713658362623,
+      0.00028380169922976553,
+      0.000655536532533014
+    ],
+    "ci95": [
+      [
+        -0.0014759726150129738,
+        -0.0027528821841575073,
+        -0.0016318870718329238
+      ],
+      [
+        0.003486859964534768,
+        0.0031429867378262428,
+        0.002957560061768811
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 28,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle45",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 28,
+    "n_excluded": 604,
+    "n_invalid_control_items_in_aligned_cohort": 559,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0010272713658362623,
+      0.00028380169922976553,
+      0.000655536532533014
+    ],
+    "ci95": [
+      [
+        -0.00287376425630979,
+        -0.004984243469426223,
+        -0.003121474200545606
+      ],
+      [
+        0.0052031207367697705,
+        0.0054435195266809636,
+        0.004756093256251407
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 54,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle46",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 821,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0011917699406227566,
+      -0.008207972279971736,
+      -0.0035081011696744898
+    ],
+    "ci95": [
+      [
+        -0.0011110811490764858,
+        -0.010532289021716974,
+        -0.005778159528114674
+      ],
+      [
+        0.0034420291955574458,
+        -0.005946251611284847,
+        -0.0013150219714929963
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle46",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 821,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0011917699406227566,
+      -0.008207972279971736,
+      -0.0035081011696744898
+    ],
+    "ci95": [
+      [
+        -0.003202986208882054,
+        -0.012489669730502083,
+        -0.007739361448518919
+      ],
+      [
+        0.005002711205862038,
+        -0.004490279931930798,
+        0.00015777763329719838
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 985,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle46",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 821,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0033000495362405977,
+      0.004759719409371933,
+      0.0040298844728062656
+    ],
+    "ci95": [
+      [
+        0.0009477378960582428,
+        0.0006629856652580202,
+        0.0019512101490464476
+      ],
+      [
+        0.00624139633194621,
+        0.009347071599571185,
+        0.006319765296871082
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 8,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle46",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 9,
+    "n_excluded": 842,
+    "n_invalid_control_items_in_aligned_cohort": 821,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0033000495362405977,
+      0.004759719409371933,
+      0.0040298844728062656
+    ],
+    "ci95": [
+      [
+        -0.0005452511832118034,
+        -0.0019804182928055522,
+        0.000516632222570479
+      ],
+      [
+        0.009244422319267519,
+        0.01318248054927348,
+        0.008260114151253214
+      ]
+    ],
+    "valid_bootstrap": 4987,
+    "bootstrap_requested": 5000,
+    "n_clusters": 16,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle46",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 27,
+    "n_excluded": 605,
+    "n_invalid_control_items_in_aligned_cohort": 552,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.0004189674358010823,
+      -0.002941596564683038,
+      -0.0016802820002420602
+    ],
+    "ci95": [
+      [
+        -0.0016395590582694993,
+        -0.004363994601178112,
+        -0.002853084361599997
+      ],
+      [
+        0.0008254805296455488,
+        -0.0015130200065222679,
+        -0.0005088323328002906
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle46",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 27,
+    "n_excluded": 605,
+    "n_invalid_control_items_in_aligned_cohort": 552,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -0.0004189674358010823,
+      -0.002941596564683038,
+      -0.0016802820002420602
+    ],
+    "ci95": [
+      [
+        -0.0024418674126819835,
+        -0.005226314451937869,
+        -0.0035649348767123955
+      ],
+      [
+        0.0015750656049252755,
+        -0.0006558676172072748,
+        0.00022773211276204622
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 400,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle46",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 27,
+    "n_excluded": 605,
+    "n_invalid_control_items_in_aligned_cohort": 552,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0020184734328520587,
+      0.004050054118798235,
+      0.003034263775825147
+    ],
+    "ci95": [
+      [
+        -0.00012943914554381516,
+        0.0006129425069553286,
+        0.0008975860555976936
+      ],
+      [
+        0.0041914351165393765,
+        0.007629418226335676,
+        0.0052004684681715265
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 27,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle46",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 27,
+    "n_excluded": 605,
+    "n_invalid_control_items_in_aligned_cohort": 552,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0020184734328520587,
+      0.004050054118798235,
+      0.003034263775825147
+    ],
+    "ci95": [
+      [
+        -0.0018090078834630597,
+        -0.0017114387555862308,
+        -0.0006648412923692166
+      ],
+      [
+        0.005742582069449575,
+        0.010105471808318604,
+        0.006761578710353825
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 54,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle47",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 16,
+    "n_excluded": 835,
+    "n_invalid_control_items_in_aligned_cohort": 820,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0008932067763293858,
+      -0.008582003237320035,
+      -0.003844398230495325
+    ],
+    "ci95": [
+      [
+        -0.0015478492945809289,
+        -0.011046324919477882,
+        -0.006235118844736474
+      ],
+      [
+        0.0031615235114228375,
+        -0.0063447009964406505,
+        -0.0016555260676778137
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle47",
+    "cohort": "all_aligned_correct",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 16,
+    "n_excluded": 835,
+    "n_invalid_control_items_in_aligned_cohort": 820,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0008932067763293858,
+      -0.008582003237320035,
+      -0.003844398230495325
+    ],
+    "ci95": [
+      [
+        -0.003600406184474065,
+        -0.012934555795888288,
+        -0.008100985897461095
+      ],
+      [
+        0.004709790739111706,
+        -0.004738837886699292,
+        -0.00020032782804455792
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 974,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle47",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 16,
+    "n_excluded": 835,
+    "n_invalid_control_items_in_aligned_cohort": 820,
+    "scheme": "source_cluster",
+    "mean": [
+      0.002561219451308716,
+      0.002104932425027073,
+      0.0023330759381678945
+    ],
+    "ci95": [
+      [
+        2.1590264034731424e-05,
+        -0.0027987023475725434,
+        -8.721250871758457e-05
+      ],
+      [
+        0.005662573227697673,
+        0.0057617366564098865,
+        0.004619067038997094
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 14,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "shuffle47",
+    "cohort": "matched_original_answer",
+    "n_tested": 1000,
+    "n_aligned_correct": 851,
+    "n_retained": 16,
+    "n_excluded": 835,
+    "n_invalid_control_items_in_aligned_cohort": 820,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.002561219451308716,
+      0.002104932425027073,
+      0.0023330759381678945
+    ],
+    "ci95": [
+      [
+        -0.0016630437627961662,
+        -0.007426410745666318,
+        -0.00194613584765951
+      ],
+      [
+        0.008184485373875268,
+        0.007282186852366326,
+        0.006368093425290369
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 28,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle47",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 24,
+    "n_excluded": 608,
+    "n_invalid_control_items_in_aligned_cohort": 555,
+    "scheme": "source_cluster",
+    "mean": [
+      -0.00014778997984085204,
+      -0.0021228405186453137,
+      -0.0011353152492430828
+    ],
+    "ci95": [
+      [
+        -0.0015191005721609894,
+        -0.003600326970706193,
+        -0.0024294454895732293
+      ],
+      [
+        0.0012199328040774346,
+        -0.0006617393000587405,
+        0.00015763883813093215
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle47",
+    "cohort": "all_aligned_correct",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 24,
+    "n_excluded": 608,
+    "n_invalid_control_items_in_aligned_cohort": 555,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      -0.00014778997984085204,
+      -0.0021228405186453137,
+      -0.0011353152492430828
+    ],
+    "ci95": [
+      [
+        -0.002326848655731007,
+        -0.004538335605300413,
+        -0.003152774171252458
+      ],
+      [
+        0.0019571081319438785,
+        0.00014716344404443627,
+        0.0008303875781951551
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 398,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle47",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 24,
+    "n_excluded": 608,
+    "n_invalid_control_items_in_aligned_cohort": 555,
+    "scheme": "source_cluster",
+    "mean": [
+      0.0004510823273449205,
+      0.0032116563537177476,
+      0.001831369340531334
+    ],
+    "ci95": [
+      [
+        -0.002686739104587289,
+        -0.0008414167854082905,
+        -0.0012698770277379283
+      ],
+      [
+        0.0033628846663050355,
+        0.0070593686042532975,
+        0.0048600060809267445
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 23,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "shuffle47",
+    "cohort": "matched_original_answer",
+    "n_tested": 800,
+    "n_aligned_correct": 632,
+    "n_retained": 24,
+    "n_excluded": 608,
+    "n_invalid_control_items_in_aligned_cohort": 555,
+    "scheme": "shared_source_target_cluster_sensitivity",
+    "mean": [
+      0.0004510823273449205,
+      0.0032116563537177476,
+      0.001831369340531334
+    ],
+    "ci95": [
+      [
+        -0.00467314561126961,
+        -0.003120531473633206,
+        -0.0029797840078920083
+      ],
+      [
+        0.005043584614762677,
+        0.00970507240363031,
+        0.006787622984170568
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 46,
+    "n_seeds": 1,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "equal_five_seed_mean",
+    "cohort": "all_aligned_correct",
+    "scheme": "seed_plus_source_cluster",
+    "n_per_seed": [
+      851,
+      851,
+      851,
+      851,
+      851
+    ],
+    "mean": [
+      0.0016211586315439037,
+      -0.007816468196908915,
+      -0.003097654782682505
+    ],
+    "ci95": [
+      [
+        -0.00029510251702210714,
+        -0.00978531541199933,
+        -0.004952072654863655
+      ],
+      [
+        0.0034989977161401574,
+        -0.005896761209879258,
+        -0.00125412843087616
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 610,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "equal_five_seed_mean",
+    "cohort": "all_aligned_correct",
+    "scheme": "seed_plus_shared_endpoint_sensitivity",
+    "n_per_seed": [
+      851,
+      851,
+      851,
+      851,
+      851
+    ],
+    "mean": [
+      0.0016211586315439037,
+      -0.007816468196908915,
+      -0.003097654782682505
+    ],
+    "ci95": [
+      [
+        -0.0012058078940715678,
+        -0.010661547552319567,
+        -0.005880687167514285
+      ],
+      [
+        0.004202817531301021,
+        -0.0051919016523746505,
+        -0.0006285018847005872
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 1482,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "equal_five_seed_mean",
+    "cohort": "matched_original_answer",
+    "scheme": "seed_plus_source_cluster",
+    "n_per_seed": [
+      9,
+      9,
+      18,
+      9,
+      16
+    ],
+    "mean": [
+      0.0032676538648148483,
+      0.0028501831804634194,
+      0.0030589185226391337
+    ],
+    "ci95": [
+      [
+        0.0006575421693615393,
+        0.000345970091103816,
+        0.0009454452693287769
+      ],
+      [
+        0.005891247188883077,
+        0.005677312180751968,
+        0.005180034116344768
+      ]
+    ],
+    "valid_bootstrap": 4995,
+    "bootstrap_requested": 5000,
+    "n_clusters": 47,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "sugarcrepe",
+    "case": "equal_five_seed_mean",
+    "cohort": "matched_original_answer",
+    "scheme": "seed_plus_shared_endpoint_sensitivity",
+    "n_per_seed": [
+      9,
+      9,
+      18,
+      9,
+      16
+    ],
+    "mean": [
+      0.0032676538648148483,
+      0.0028501831804634194,
+      0.0030589185226391337
+    ],
+    "ci95": [
+      [
+        -0.000316971330387064,
+        -0.0009468461012272058,
+        7.676919044274371e-05
+      ],
+      [
+        0.00698524445217838,
+        0.007113424290049364,
+        0.006096522032514086
+      ]
+    ],
+    "valid_bootstrap": 4859,
+    "bootstrap_requested": 5000,
+    "n_clusters": 99,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "equal_five_seed_mean",
+    "cohort": "all_aligned_correct",
+    "scheme": "seed_plus_source_cluster",
+    "n_per_seed": [
+      632,
+      632,
+      632,
+      632,
+      632
+    ],
+    "mean": [
+      -0.0004181253061207209,
+      -0.002885381436471383,
+      -0.0016517533712960518
+    ],
+    "ci95": [
+      [
+        -0.0016082364823671168,
+        -0.0042741871898627345,
+        -0.0027901187732879322
+      ],
+      [
+        0.0007608178962634915,
+        -0.0015480396145388185,
+        -0.00055803895439451
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 373,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "equal_five_seed_mean",
+    "cohort": "all_aligned_correct",
+    "scheme": "seed_plus_shared_endpoint_sensitivity",
+    "n_per_seed": [
+      632,
+      632,
+      632,
+      632,
+      632
+    ],
+    "mean": [
+      -0.0004181253061207209,
+      -0.002885381436471383,
+      -0.0016517533712960518
+    ],
+    "ci95": [
+      [
+        -0.0020034073786401514,
+        -0.0046659210117584015,
+        -0.003160448325011566
+      ],
+      [
+        0.0012034121985908595,
+        -0.0011249373983944473,
+        -0.00019098880681596734
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 400,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "equal_five_seed_mean",
+    "cohort": "matched_original_answer",
+    "scheme": "seed_plus_source_cluster",
+    "n_per_seed": [
+      32,
+      21,
+      28,
+      27,
+      24
+    ],
+    "mean": [
+      0.0004233141924893902,
+      0.0016116074634742554,
+      0.0010174608279818228
+    ],
+    "ci95": [
+      [
+        -0.0023505320041251774,
+        -0.0018096020460461133,
+        -0.001808049438570323
+      ],
+      [
+        0.0027362264278369326,
+        0.004736116594713153,
+        0.0034330554421548387
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 82,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  },
+  {
+    "dataset": "winoground",
+    "case": "equal_five_seed_mean",
+    "cohort": "matched_original_answer",
+    "scheme": "seed_plus_shared_endpoint_sensitivity",
+    "n_per_seed": [
+      32,
+      21,
+      28,
+      27,
+      24
+    ],
+    "mean": [
+      0.0004233141924893902,
+      0.0016116074634742554,
+      0.0010174608279818228
+    ],
+    "ci95": [
+      [
+        -0.0032818035576272393,
+        -0.002911678487206305,
+        -0.002606518049218293
+      ],
+      [
+        0.0034631942801231132,
+        0.00583430853112328,
+        0.0042166111680385235
+      ]
+    ],
+    "valid_bootstrap": 5000,
+    "bootstrap_requested": 5000,
+    "n_clusters": 173,
+    "n_seeds": 5,
+    "order": [
+      "original",
+      "swapped",
+      "balanced"
+    ]
+  }
+]

@@ -21,9 +21,9 @@ else
 fi
 
 case "${MODEL}" in
-  qwen3vl_4b|qwen3vl_8b) LAYERS="$(seq -s, 18 35)"; EXPORT_LAYERS="18-35" ;;
-  gemma3_4b) LAYERS="$(seq -s, 17 33)"; EXPORT_LAYERS="17-33" ;;
-  internvl3_8b) LAYERS="$(seq -s, 14 27)"; EXPORT_LAYERS="14-27" ;;
+  qwen3vl_4b|qwen3vl_8b) EXPORT_LAYERS="18-35" ;;
+  gemma3_4b) EXPORT_LAYERS="17-33" ;;
+  internvl3_8b) EXPORT_LAYERS="14-27" ;;
 esac
 
 CONFIG_ROOT="$("${PYTHON}" "${ROOT}/release_tools/configure.py" \
@@ -64,7 +64,7 @@ run_e4() {
   [[ "${MODE}" == "smoke" ]] && debug=(--debug-max-samples 4)
   run_logged e4 "${PYTHON}" -u scripts/run_s3e_e4_layer_direction_structure.py \
     --config "${CONFIG_ROOT}/e4.yaml" --model-alias "${MODEL}" \
-    --layers "${LAYERS}" --skip-directional --skip-random-negative \
+    --skip-directional --skip-random-negative \
     "${debug[@]}" --overwrite
   run_logged fixed_band "${PYTHON}" release_tools/compute_public_preserve_anchor_delta_lex.py \
     --model-dir "${OUTPUT_ROOT}/e4_layer_direction_structure" \

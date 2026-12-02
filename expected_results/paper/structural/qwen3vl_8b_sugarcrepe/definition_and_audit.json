@@ -1,0 +1,115 @@
+{
+  "behavior_groups": [
+    "strict_correct"
+  ],
+  "block_size": 256,
+  "bootstrap_iterations": 5000,
+  "bootstrap_seed": 42,
+  "definition_warning": "This output is preserve-anchored and must not be labeled as the paper's positive-anchor Delta_lex.",
+  "layer_mean_audit": {
+    "complete_items": 7086,
+    "incomplete_item_missing_layers": {},
+    "incomplete_items": 0,
+    "layer_label": "mean[18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35]",
+    "required_layers": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  "metadata_audit": {
+    "behavior_group_row_counts": {
+      "strict_correct": 765288
+    },
+    "complete_group_counts_by_layer": {
+      "18": 7086,
+      "19": 7086,
+      "20": 7086,
+      "21": 7086,
+      "22": 7086,
+      "23": 7086,
+      "24": 7086,
+      "25": 7086,
+      "26": 7086,
+      "27": 7086,
+      "28": 7086,
+      "29": 7086,
+      "30": 7086,
+      "31": 7086,
+      "32": 7086,
+      "33": 7086,
+      "34": 7086,
+      "35": 7086
+    },
+    "complete_sample_layer_groups": 127548,
+    "condition_row_counts": {
+      "lexical_original": 127548,
+      "lexical_swapped": 127548,
+      "preserve_original": 127548,
+      "preserve_swapped": 127548,
+      "structured_stress_original": 127548,
+      "structured_stress_swapped": 127548
+    },
+    "config_hashes": [
+      "1c4529b8bdfd5631"
+    ],
+    "incomplete_sample_layer_groups": 0,
+    "missing_condition_group_counts": {},
+    "model_aliases": [
+      "qwen3vl_8b"
+    ],
+    "prompt_versions": [
+      "ab_forced_choice_decision_v1"
+    ],
+    "selected_metadata_rows": 765288,
+    "selected_sample_layer_groups": 127548
+  },
+  "metadata_path": "${RUN_ROOT}/outputs/sugarcrepe/models/qwen3vl_8b/e4_layer_direction_structure/decision_state_metadata.jsonl",
+  "metric_formula": "0.5 * sum_order[d(h_stress,h_preserve) - d(h_lexical,h_preserve)]",
+  "metric_name": "preserve_anchor_stress_minus_lexical",
+  "model_dir": "${RUN_ROOT}/outputs/sugarcrepe/models/qwen3vl_8b/e4_layer_direction_structure",
+  "n_item_rows": 127548,
+  "n_layer_mean_item_rows": 7086,
+  "paper_positive_anchor_delta_lex": false,
+  "selected_layers": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "vector_dtype": "float32",
+  "vector_path": "${RUN_ROOT}/outputs/sugarcrepe/models/qwen3vl_8b/e4_layer_direction_structure/decision_state_vectors.npy",
+  "vector_shape": [
+    2163168,
+    4096
+  ]
+}

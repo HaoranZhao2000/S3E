@@ -1,0 +1,11 @@
+{
+  "orthogonal_stress_vs_readout_original": -9.313225746154785e-09,
+  "orthogonal_stress_vs_readout_swapped": 0.0,
+  "readout_original_split_half_overlap": 0.999767541885376,
+  "readout_original_vs_swapped": 0.4430689215660095,
+  "readout_span_rank": 2,
+  "readout_swapped_split_half_overlap": 0.9998453855514526,
+  "stress_remaining_norm_after_readout_projection": 0.9982494445456612,
+  "stress_vs_readout_original": -0.024310149252414703,
+  "stress_vs_readout_swapped": 0.0375654473900795
+}

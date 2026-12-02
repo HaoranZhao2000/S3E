@@ -1,0 +1,178 @@
+subset_path: data/s3e/aaai_public/frozen_by_dataset/winoground/s3e_aaai_winoground_seed42.jsonl
+e1_behavior_path: outputs/paper/winoground/models/qwen3vl_8b/e1_behavior_baseline/qwen3vl_8b/behavior_normalized.jsonl
+e3_output_dir: outputs/paper/winoground/models/qwen3vl_8b/e3_stress_specificity
+e4_output_dir: outputs/paper/winoground/models/qwen3vl_8b/e4_layer_direction_structure
+output_dir: outputs/paper/winoground/models/qwen3vl_8b/e5_heldout_direction_intervention/qwen3vl_8b
+seed: 42
+overwrite: false
+model:
+  model_alias: qwen3vl_8b
+  adapter_type: generative_mllm
+  model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+  device: cuda
+  dtype: bfloat16
+  do_sample: false
+  max_new_tokens: 4
+  model_family: qwen3_vl
+probe:
+  prompt_version: ab_forced_choice_decision_v1
+  template: 'Which caption better matches the image? Answer only A or B.
+
+    A: "{caption_A}"
+
+    B: "{caption_B}"
+
+    '
+  representation_site: pre_answer_token
+samples:
+  primary_group: strict_correct
+  include_groups:
+  - strict_correct
+  max_samples_per_group:
+    strict_correct: 300
+  stratify_by:
+  - source
+  - stress_type
+  fixed_seed: 42
+conditions:
+  structured_stress_original:
+    enabled: true
+    caption_A: positive
+    caption_B: stress
+    expected_choice: A
+    expected_semantic_label: positive
+    treat_as_accuracy: true
+  structured_stress_swapped:
+    enabled: true
+    caption_A: stress
+    caption_B: positive
+    expected_choice: B
+    expected_semantic_label: positive
+    treat_as_accuracy: true
+  preserve_original:
+    enabled: false
+    caption_A: positive
+    caption_B: preserve
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  preserve_swapped:
+    enabled: false
+    caption_A: preserve
+    caption_B: positive
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  lexical_original:
+    enabled: false
+    caption_A: positive
+    caption_B: lexical_control
+    use_sidecar_if_missing: false
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  lexical_swapped:
+    enabled: false
+    caption_A: lexical_control
+    caption_B: positive
+    use_sidecar_if_missing: false
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+controls:
+  synthesize_missing_lexical: false
+  lexical_strategy: punctuation_surface
+  synthesize_missing_random_negative: false
+  random_negative_strategy: deterministic_cross_source_derangement
+intervention:
+  enabled: true
+  intervention_type: projection_removal
+  batch_size: 2
+  primary_target_layer: 24
+  secondary_target_layers:
+  - 35
+  control_layers:
+  - 10
+  direction_types:
+  - stress_pc1
+  - preserve_pc1
+  - lexical_pc1
+  - random
+  primary_direction: stress_pc1
+  alpha_values:
+  - 0.0
+  - 0.5
+  - 1.0
+  formula: h_prime = h - alpha * proj(h, v)
+  apply_to:
+    token_position: pre_answer_token
+    whole_hidden_tensor: false
+  n_random_directions: 3
+  normalize_direction: true
+  preserve_residual_norm: false
+metrics:
+  primary_metric: expected_logit_margin_change
+  compute_choice_flip: true
+  compute_expected_logit_margin_change: true
+  compute_A_minus_B_margin_change: true
+  compute_parse_rate: true
+  compute_relative_norm_change: true
+  compute_condition_specific_effect: true
+  compute_selective_damage: true
+  compute_noop_sanity: true
+analysis:
+  compare_directions: true
+  compare_layers: true
+  run_correct_only: true
+  run_behavior_group_comparison: true
+  run_source_breakdown: true
+  run_stress_type_breakdown: true
+  bootstrap_ci: true
+  bootstrap_samples: 2000
+cache:
+  require_config_hash_match: true
+  write_config_hash_to_metadata: true
+  fail_on_cache_config_mismatch: true
+progress:
+  log_every_prompts: 5
+reports:
+  write_markdown_report: true
+  write_latex_tables: false
+  write_plots: false
+warnings:
+  max_noop_choice_change_rate: 0.02
+  max_noop_margin_change_abs: 1.0e-05
+  max_mean_relative_norm_change: 0.3
+  max_parse_failure_rate: 0.05
+image_resolution:
+  semanticstress_image_roots: []
+  image_roots: []
+  coco_roots: []
+  winoground_roots: []
+  aro_roots: []
+  extra_roots: []
+aaai_public:
+  source: winoground
+  model_alias: qwen3vl_8b
+  pooled_across_datasets: false
+  layer_selection_source: public_e4_discovery
+  intervention_design: source_item_heldout_e4_pc1_projection_v1
+  replication_axis: within_family_scale
+  reference_model_alias: qwen3vl_4b
+heldout_split:
+  unit: public_source_item
+  seed: 42
+  discovery_fraction: 0.5
+  evaluation_cap: 300
+  layer_selection_discovery_cap: 512
+  candidate_layers:
+  - 24
+  - 35
+  direction_estimation_partition: discovery
+  intervention_partition: evaluation
+  strict_pass_requires:
+  - stress_damage_ci_low_gt_0
+  - stress_minus_random_ci_low_gt_0
+  - stress_minus_preserve_ci_low_gt_0
+  - stress_minus_lexical_ci_low_gt_0
+  - noop_and_norm_safety

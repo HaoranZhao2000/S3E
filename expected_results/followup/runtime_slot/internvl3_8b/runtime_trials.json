@@ -1,0 +1,2882 @@
+[
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7423303797841072,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.3925904920324683,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 9.970785363577306,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.48563830088824,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.919006384909153,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.597104772925377,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.877637334167957,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9790145270526409,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.519123502075672,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.756612501107156,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9533842587843537,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9010328948497772,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.43236528802663,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7334363972768188,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.39213452860713,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 9.971535965800285,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7393412785604596,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.391452493146062,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 9.951214061118662,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.455708613619208,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.908751112408936,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.5983788734301925,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.890776633284986,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9669666839763522,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.650504484772682,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.8775346195325255,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.977278751321137,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.900086933746934,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.804824780672789,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9903370812535286,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.8859012760221958,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.540738550014794,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.6943742334842682,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.384515973739326,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 4.090443792752922,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.2236009649932384,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9057288197800517,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.62259448133409,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.846056708134711,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9512526728212833,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.599104017019272,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.770818933844566,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9545242702588439,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9003201145678759,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.203411128371954,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.6876786146312952,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.377911259420216,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 4.075798121280968,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9637275096029043,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.904088701121509,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.617998488247395,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.917221311479807,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9030780587345362,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.6250143786892295,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.796647214330733,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9546259269118309,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.584758211858571,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.93338131532073,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9743272382766008,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9078632714226842,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.566982475109398,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7452787589281797,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.411192001774907,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 10.090763438493013,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9566885596141219,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.901601075194776,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.546421565115452,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.8289575930684805,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.455252366140485,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 10.122026076540351,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.495796632952988,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7476131273433566,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.644477690570056,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.9209546241909266,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9659066535532475,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.911289170384407,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.520922373980284,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7369545521214604,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.4281147560104728,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 10.027546889148653,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9548291210085154,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.8955822931602597,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.574309683404863,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.828329822048545,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.9210847048088908,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.621278543025255,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.764694809913635,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9743582122027874,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 5.576079165562987,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.685649655759335,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 0.9545582383871078,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 1.885949533432722,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 0,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.534520814195275,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 0,
+    "mode": "single_forward",
+    "seconds": 1.7388868518173695,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 0,
+    "mode": "two_order_forwards",
+    "seconds": 3.4299008240923285,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 0,
+    "mode": "six_plain_forwards",
+    "seconds": 9.996493166312575,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.4153171963989735,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 9.911854596808553,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.606225054711103,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.7519777519628406,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.601004249416292,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.8496613427996635,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9721539178863168,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.9066547928377986,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.842843482270837,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9522916730493307,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8913556151092052,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.515259358100593,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.7323265969753265,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.4408839028328657,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 10.038721454329789,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.535364734008908,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.4343078387901187,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 9.965573778375983,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.445924516767263,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.737329508177936,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.572951442562044,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.825369252823293,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9549164343625307,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8984724413603544,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.881635253317654,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9581371834501624,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8969493238255382,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.5476610930636525,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9550119284540415,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8837406262755394,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.532875710166991,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.712603069841862,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.3920695008710027,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 4.08759796153754,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.187577283941209,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.6916833715513349,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.508571518585086,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.806794006377459,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9490458751097322,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8909844094887376,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.709374720230699,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9563520858064294,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8908161027356982,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.539745652116835,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.6875568712130189,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.3750110678374767,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 4.059825534000993,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.168169415555894,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.9145687520503998,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.611360451206565,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.913543744944036,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9713967787101865,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.6124587235972285,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.786670133471489,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9537811605259776,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.898044609464705,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.859104632399976,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9781427970156074,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.895505990833044,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.576192155480385,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.7420982848852873,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.39599734172225,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 9.952018704265356,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.61531756259501,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.9038869850337505,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.595528614707291,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.803946444764733,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9655631212517619,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 9.891908650286496,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.576180959120393,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.741511824540794,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.41766654048115,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.918632827699184,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9598782397806644,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.9151247879490256,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.5517815900966525,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.7166186161339283,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.448563488200307,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 10.008535992354155,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.547469989396632,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.9112181793898344,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.596853570081294,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.877440136857331,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9580281935632229,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.525381003506482,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.765846039168537,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.9654198382049799,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8920714911073446,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.7024594489485025,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 0.957392230629921,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 1.8925477406010032,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 5.526276753284037,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 1,
+    "mode": "single_forward",
+    "seconds": 1.7330602537840605,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 1,
+    "mode": "two_order_forwards",
+    "seconds": 3.443203435279429,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 1,
+    "mode": "six_plain_forwards",
+    "seconds": 10.028689028695226,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 1,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.53189165983349,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 10.136601391248405,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.612158440984786,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 21980250112,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.7522264178842306,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000263",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.3937563793733716,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228851712,
+    "peak_reserved_bytes": 19925041152,
+    "incremental_allocated_bytes": 3329641984
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.895966242998838,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.97647275775671,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9025632161647081,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000289",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.589161165058613,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9546758383512497,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.8905351553112268,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.520391085185111,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_000538",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.880380759947002,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.4288780950009823,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 9.994077891111374,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.434769491665065,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001348",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.745571187697351,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 10.042445417493582,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.483789053745568,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.744497579522431,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001634",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.4376395186409354,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225450496,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326240768
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.89254722930491,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9541185414418578,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.888126709498465,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001738",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.578179661184549,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9610503371804953,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9123896304517984,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.589804710820317,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_attribute_001833",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.856039026752114,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17733024768,
+    "peak_reserved_bytes": 19277021184,
+    "incremental_allocated_bytes": 1833815040
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9352092202752829,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.6073366869241,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.826570644043386,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000402",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9799917116761208,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 4.062079872004688,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.219216424040496,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222956544,
+    "peak_reserved_bytes": 18087936000,
+    "incremental_allocated_bytes": 1323746816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.6888505630195141,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000671",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.383909814991057,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17222069760,
+    "peak_reserved_bytes": 17270046720,
+    "incremental_allocated_bytes": 1322860032
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.86285353731364,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9478903142735362,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.8987159859389067,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712678912,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813469184
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000716",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.614435265772045,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9540506061166525,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9012451292946935,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.598188920877874,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_000761",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.7708306619897485,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.3785744979977608,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 4.067037453874946,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 4.199965472333133,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17213675520,
+    "peak_reserved_bytes": 18075353088,
+    "incremental_allocated_bytes": 1314465792
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001047",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.6864963946864009,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17210938880,
+    "peak_reserved_bytes": 17263755264,
+    "incremental_allocated_bytes": 1311729152
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.606878845952451,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.889454221352935,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17736767488,
+    "peak_reserved_bytes": 19287506944,
+    "incremental_allocated_bytes": 1837557760
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9615770895034075,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_001078",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9134428724646568,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17734683136,
+    "peak_reserved_bytes": 18152947712,
+    "incremental_allocated_bytes": 1835473408
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.696382478810847,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9564640456810594,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.888236210681498,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002059",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.513467768207192,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9577496200799942,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9077178798615932,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 18140364800,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.5895005613565445,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002467",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.82928651291877,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17723352576,
+    "peak_reserved_bytes": 19266535424,
+    "incremental_allocated_bytes": 1824142848
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.413294406607747,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 9.969770880416036,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.642176087014377,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19235564544,
+    "peak_reserved_bytes": 21986541568,
+    "incremental_allocated_bytes": 3336354816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_002832",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.7543279454112053,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232136192,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332926464
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.606179696507752,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.825372113846242,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17717603328,
+    "peak_reserved_bytes": 19256049664,
+    "incremental_allocated_bytes": 1818393600
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9716111198067665,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003033",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9049058333039284,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714882560,
+    "peak_reserved_bytes": 18134073344,
+    "incremental_allocated_bytes": 1815672832
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.49903621058911,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.7505591260269284,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.440070495940745,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003045",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 10.132894393987954,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19232192512,
+    "peak_reserved_bytes": 19927138304,
+    "incremental_allocated_bytes": 3332982784
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9602601956576109,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9153025383129716,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17728002048,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1828792320
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.655103457160294,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003147",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.821606154553592,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17729731584,
+    "peak_reserved_bytes": 18146656256,
+    "incremental_allocated_bytes": 1830521856
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.3890794655308127,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 9.972746740095317,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.45945097785443,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225900544,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3326690816
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_object_003302",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.7372984336689115,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19223798784,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3324589056
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.586851757951081,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.843031842261553,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17721975296,
+    "peak_reserved_bytes": 19262341120,
+    "incremental_allocated_bytes": 1822765568
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9905165741220117,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000246",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.9080707775428891,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17719363072,
+    "peak_reserved_bytes": 18138267648,
+    "incremental_allocated_bytes": 1820153344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.865883105434477,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9544652225449681,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.8755508288741112,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17712708608,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1813498880
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000500",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.611928821541369,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17716046848,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1816837120
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 0.9532900368794799,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 1.8947001043707132,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17710895616,
+    "peak_reserved_bytes": 18131976192,
+    "incremental_allocated_bytes": 1811685888
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 5.606596231460571,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_000846",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 5.779926144517958,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 17714243072,
+    "peak_reserved_bytes": 19251855360,
+    "incremental_allocated_bytes": 1815033344
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 2,
+    "mode": "two_order_forwards",
+    "seconds": 3.3994131572544575,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 2,
+    "mode": "six_plain_forwards",
+    "seconds": 10.021345260553062,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 2,
+    "mode": "six_prompt_diagnostic",
+    "seconds": 11.430743025615811,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19228492288,
+    "peak_reserved_bytes": 21973958656,
+    "incremental_allocated_bytes": 3329282560
+  },
+  {
+    "subset_id": "s3e_sugarcrepe_relation_001017",
+    "repeat": 2,
+    "mode": "single_forward",
+    "seconds": 1.748064635321498,
+    "baseline_allocated_bytes": 15899209728,
+    "peak_allocated_bytes": 19225506816,
+    "peak_reserved_bytes": 19920846848,
+    "incremental_allocated_bytes": 3326297088
+  }
+]

@@ -1,0 +1,4 @@
+left,right,contrast,n_matched_items,left_mean,right_mean,mean_paired_difference,ci_low_95_paired_difference,ci_high_95_paired_difference,pct_items_left_gt_right,ci_excludes_zero,cohort
+aligned,blank,aligned_minus_blank,123,0.024958728182498894,0.013759369180346785,0.011199359002152109,0.00935653647392746,0.013128604062823637,0.8699186991869918,True,pairwise_strict_correct
+aligned,shuffled,aligned_minus_shuffled,302,0.021260331030537573,0.012425459696581648,0.008834871333955928,0.007572945404312601,0.01011175074223278,0.8112582781456954,True,pairwise_strict_correct
+blank,shuffled,blank_minus_shuffled,56,0.009910586038752207,0.012146336070838428,-0.002235750032086221,-0.0046450502520042755,5.5764911193694855e-05,0.48214285714285715,False,pairwise_strict_correct

@@ -1,0 +1,40 @@
+{
+  "single_forward": {
+    "n": 72,
+    "mean_seconds": 0.2047995765848706,
+    "median_seconds": 0.2055792254395783,
+    "p90_seconds": 0.23347022607922555,
+    "max_peak_allocated_bytes": 18042334720,
+    "max_peak_reserved_bytes": 18220056576,
+    "max_incremental_allocated_bytes": 499495424
+  },
+  "two_order_forwards": {
+    "n": 72,
+    "mean_seconds": 0.40676662417697823,
+    "median_seconds": 0.4132356718182564,
+    "p90_seconds": 0.45528058959171175,
+    "max_peak_allocated_bytes": 18042334720,
+    "max_peak_reserved_bytes": 18220056576,
+    "max_incremental_allocated_bytes": 499495424
+  },
+  "six_plain_forwards": {
+    "n": 72,
+    "mean_seconds": 1.2340516600525007,
+    "median_seconds": 1.252834554295987,
+    "p90_seconds": 1.381258202996105,
+    "max_peak_allocated_bytes": 18044091904,
+    "max_peak_reserved_bytes": 18503172096,
+    "max_incremental_allocated_bytes": 501252608
+  },
+  "six_prompt_diagnostic": {
+    "n": 72,
+    "mean_seconds": 1.304462674048005,
+    "median_seconds": 1.3125782166607678,
+    "p90_seconds": 1.4696814506314695,
+    "max_peak_allocated_bytes": 18044091904,
+    "max_peak_reserved_bytes": 18503172096,
+    "max_incremental_allocated_bytes": 501252608
+  },
+  "diagnostic_over_single_ratio": 6.369459819207317,
+  "diagnostic_over_six_plain_ratio": 1.0570567799345685
+}

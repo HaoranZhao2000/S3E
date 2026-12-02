@@ -1,0 +1,4 @@
+evaluation_order,n_source_items,n_positive_baseline_items,mean_baseline_expected_margin,mean_stress_margin_damage,ratio_of_mean_damage_to_mean_baseline,mean_item_relative_damage_positive_baselines,relative_damage_image_cluster_ci_low_95,relative_damage_image_cluster_ci_high_95,n_item_order_trials,choice_flip_rate,choice_flip_image_cluster_ci_low_95,choice_flip_image_cluster_ci_high_95
+overall,500,499,13.35134375,2.01359375,0.15081581207884037,0.14961208743023233,0.14614047234488922,0.15249109678750145,1000,0.006,0.0019193857965451055,0.01125703564727955
+original,500,496,12.38,-0.174625,-0.01410541195476575,-0.043747315289738534,-0.06032726413452643,-0.02934336746861255,500,0.006,0.0,0.013671875
+swapped,500,496,14.3226875,4.2018125,0.29336760297255665,0.34815094535204,0.304420388399084,0.4172538196170436,500,0.006,0.0,0.013725490196078431

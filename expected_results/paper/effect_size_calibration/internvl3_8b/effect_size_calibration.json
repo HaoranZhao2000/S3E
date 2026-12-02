@@ -1,0 +1,182 @@
+{
+  "audits": {
+    "intervention:internvl3_8b": {
+      "alpha": 1.0,
+      "bootstrap_iterations": 5000,
+      "input_rows": 18000,
+      "path": "${PROJECT_ROOT}/outputs/s3e/aaai_public/sugarcrepe/models/internvl3_8b/e5_heldout_direction_intervention/internvl3_8b/intervention_raw.jsonl",
+      "positive_baseline_items": 500,
+      "seed": 100042,
+      "stress_items": 500
+    },
+    "structural:internvl3_8b": {
+      "bootstrap_iterations": 5000,
+      "complete_rows": 7137,
+      "input_rows": 7137,
+      "path": "${PROJECT_ROOT}/outputs/s3e/aaai_public/sugarcrepe/models/internvl3_8b/preserve_anchor_tophalf_14_27/preserve_anchor_layer_mean_item_scores.csv",
+      "seed": 42
+    }
+  },
+  "metrics": [
+    {
+      "analysis": "structural",
+      "ci_high_95": 0.024412363613016786,
+      "ci_low_95": 0.02406610928895818,
+      "estimate": 0.024234824001141256,
+      "label": "internvl3_8b",
+      "metric": "mean_stress_distance_to_preserve",
+      "n_items": 7137,
+      "note": ""
+    },
+    {
+      "analysis": "structural",
+      "ci_high_95": 0.014438591117017735,
+      "ci_low_95": 0.01429575570744946,
+      "estimate": 0.014367354866091513,
+      "label": "internvl3_8b",
+      "metric": "mean_lexical_distance_to_preserve",
+      "n_items": 7137,
+      "note": ""
+    },
+    {
+      "analysis": "structural",
+      "ci_high_95": 0.010063496661210317,
+      "ci_low_95": 0.009680545099732667,
+      "estimate": 0.00986746913504974,
+      "label": "internvl3_8b",
+      "metric": "mean_preserve_anchor_delta",
+      "n_items": 7137,
+      "note": ""
+    },
+    {
+      "analysis": "structural",
+      "ci_high_95": 1.2187369298574364,
+      "ci_low_95": 1.1664664992544567,
+      "estimate": 1.1924441232942573,
+      "label": "internvl3_8b",
+      "metric": "paired_cohens_dz",
+      "n_items": 7137,
+      "note": "mean paired delta divided by sample SD of paired deltas"
+    },
+    {
+      "analysis": "structural",
+      "ci_high_95": 0.702367799273973,
+      "ci_low_95": 0.671900643614002,
+      "estimate": 0.6867978989186115,
+      "label": "internvl3_8b",
+      "metric": "relative_excess_over_lexical_distance",
+      "n_items": 7137,
+      "note": "mean delta divided by mean lexical-to-preserve distance"
+    },
+    {
+      "analysis": "structural",
+      "ci_high_95": null,
+      "ci_low_95": null,
+      "estimate": 0.8858063612161973,
+      "label": "internvl3_8b",
+      "metric": "fraction_items_delta_gt_zero",
+      "n_items": 7137,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 6.35156953125,
+      "ci_low_95": 5.9800320312499995,
+      "estimate": 6.16540625,
+      "label": "internvl3_8b",
+      "metric": "mean_baseline_correct_margin",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 3.77459921875,
+      "ci_low_95": 3.5484359375,
+      "estimate": 3.66228125,
+      "label": "internvl3_8b",
+      "metric": "mean_stress_direction_margin_damage",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 0.5961382044679226,
+      "ci_low_95": 0.587464914300135,
+      "estimate": 0.5918964414507752,
+      "label": "internvl3_8b",
+      "metric": "mean_relative_margin_damage",
+      "n_items": 500,
+      "note": "item damage divided by its positive baseline correct margin"
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 0.332,
+      "ci_low_95": 0.29,
+      "estimate": 0.312,
+      "label": "internvl3_8b",
+      "metric": "stress_direction_choice_flip_rate",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 3.093765089200324,
+      "ci_low_95": 2.6781102215295753,
+      "estimate": 2.870214930701678,
+      "label": "internvl3_8b",
+      "metric": "stress_minus_random_damage_paired_dz",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 3.7841229166666666,
+      "ci_low_95": 3.562394010416667,
+      "estimate": 3.672614583333333,
+      "label": "internvl3_8b",
+      "metric": "mean_stress_minus_random_damage",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 2.745201724747925,
+      "ci_low_95": 2.404123838793503,
+      "estimate": 2.562117199075815,
+      "label": "internvl3_8b",
+      "metric": "stress_minus_preserve_pc1_damage_paired_dz",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 2.0655640625,
+      "ci_low_95": 1.9288734374999998,
+      "estimate": 1.99725,
+      "label": "internvl3_8b",
+      "metric": "mean_stress_minus_preserve_pc1_damage",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 3.468524941327449,
+      "ci_low_95": 2.9411806431773986,
+      "estimate": 3.1844010582769964,
+      "label": "internvl3_8b",
+      "metric": "stress_minus_lexical_pc1_damage_paired_dz",
+      "n_items": 500,
+      "note": ""
+    },
+    {
+      "analysis": "intervention",
+      "ci_high_95": 5.830071636962891,
+      "ci_low_95": 5.518619805908203,
+      "estimate": 5.673984985351563,
+      "label": "internvl3_8b",
+      "metric": "mean_stress_minus_lexical_pc1_damage",
+      "n_items": 500,
+      "note": ""
+    }
+  ]
+}
