@@ -1,0 +1,101 @@
+subset_path: data/s3e/aaai_public/frozen_by_dataset/winoground/s3e_aaai_winoground_seed42.jsonl
+output_dir: outputs/s3e/aaai_public/winoground/e1_behavior_baseline
+seed: 42
+overwrite: false
+run:
+  full_subset: true
+  debug_max_samples: null
+  preserve_subset_id: true
+  save_raw_outputs: true
+  save_parsed_outputs: true
+models:
+- model_alias: qwen3vl_4b
+  adapter_type: generative_mllm
+  model_name_or_path: null
+  enabled: true
+  device: cuda
+  dtype: bfloat16
+  max_new_tokens: 8
+  do_sample: false
+- model_alias: qwen3vl_8b
+  adapter_type: generative_mllm
+  model_name_or_path: null
+  enabled: false
+  device: cuda
+  dtype: bfloat16
+  max_new_tokens: 8
+  do_sample: false
+- model_alias: gemma3_4b
+  adapter_type: generative_mllm
+  model_name_or_path: null
+  enabled: false
+  device: cuda
+  dtype: bfloat16
+  max_new_tokens: 8
+  do_sample: false
+- model_alias: clip_vit_l14
+  adapter_type: contrastive_clip
+  model_name_or_path: null
+  enabled: false
+  device: cuda
+  dtype: float16
+- model_alias: blip_itm_base
+  adapter_type: blip_itm
+  model_name_or_path: null
+  enabled: false
+  device: cuda
+  dtype: float16
+behavior_conditions:
+  generative_mllm:
+    run_positive_vs_stress_original: true
+    run_positive_vs_stress_swapped: true
+    run_positive_vs_preserve: true
+    run_positive_vs_random_negative: false
+    prompt_version: v1
+    valid_choices:
+    - A
+    - B
+  contrastive_clip:
+    run_positive_vs_stress: true
+    run_positive_vs_preserve: true
+    run_positive_vs_random_negative: false
+  blip_itm:
+    run_positive_vs_stress: true
+    run_positive_vs_preserve: true
+    run_positive_vs_random_negative: false
+metrics:
+  invalid_counts_as_incorrect: true
+  compute_valid_only_metrics: true
+  compute_source_breakdown: true
+  compute_stress_type_breakdown: true
+  compute_source_by_stress_type_breakdown: true
+  compute_preserve_preference: true
+  compute_margin_metrics: true
+report:
+  write_model_reports: true
+  write_combined_report: true
+  write_latex_ready_tables: true
+warnings:
+  max_invalid_rate: 0.1
+  max_ab_accuracy_gap: 0.1
+  max_extreme_position_bias: 0.75
+image_resolution:
+  semanticstress_image_roots: []
+  image_roots: []
+  coco_roots: []
+  winoground_roots: []
+  aro_roots: []
+  extra_roots: []
+  sugarcrepe_replace_att_cache_dirs: []
+  sugarcrepe_swap_obj_cache_dirs: []
+  aro_relation_cache_dirs: []
+  aro_order_cache_dirs: []
+  winoground_cache_dirs: []
+  sugarcrepe_extracted_root: outputs/s3e/e1_behavior_baseline/extracted_images/sugarcrepe
+  aro_extracted_root: outputs/s3e/e1_behavior_baseline/extracted_images/aro
+  winoground_extracted_root: outputs/s3e/e1_behavior_baseline/extracted_images/winoground
+aaai_public:
+  source: winoground
+  pooled_across_datasets: false
+  control_audit_method: structural_exact_content_v1
+  independent_human_annotation: false

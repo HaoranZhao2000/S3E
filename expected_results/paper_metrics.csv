@@ -1,0 +1,6 @@
+dataset,model,strict_n,balanced_fixed_band_mean,role
+sugarcrepe,qwen3vl_4b,7115,0.02115,structural
+sugarcrepe,qwen3vl_8b,7086,0.02362,structural
+sugarcrepe,gemma3_4b,5733,0.00224,partial_structural
+winoground,qwen3vl_8b,629,0.02774,cross_dataset_structural
+sugarcrepe,internvl3_8b,7137,0.00987,cross_family_structural

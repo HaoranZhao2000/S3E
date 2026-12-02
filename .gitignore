@@ -10,3 +10,11 @@ configs/api_keys.yaml
 /runs/
 /slurm_logs/
 *.safetensors
+
+cache/
+logs/
+configs/generated/
+data/images/
+data/derived_controls/
+runtime_manifest.json
+data/s3e/aaai_public/semantic_stress_pool_images/

@@ -1,0 +1,131 @@
+subset_path: data/s3e/aaai_public/frozen_by_dataset/sugarcrepe/s3e_aaai_sugarcrepe_seed42.jsonl
+e1_behavior_path: outputs/s3e/aaai_public/sugarcrepe/e1_behavior_baseline/qwen3vl_4b/behavior_normalized.jsonl
+e2b_output_dir: outputs/s3e/aaai_public/sugarcrepe/e2b_pairwise_decision_probe/qwen3vl_4b
+e3_output_dir: outputs/s3e/aaai_public/sugarcrepe/e3_stress_specificity/qwen3vl_4b
+output_dir: outputs/s3e/aaai_public/sugarcrepe/e4_layer_direction_structure/qwen3vl_4b
+seed: 42
+overwrite: false
+model:
+  model_alias: qwen3vl_4b
+  adapter_type: generative_mllm
+  model_name_or_path: null
+  device: cuda
+  dtype: bfloat16
+  do_sample: false
+  max_new_tokens: 4
+probe:
+  prompt_version: ab_forced_choice_decision_v1
+  template: 'Which caption better matches the image? Answer only A or B.
+
+    A: "{caption_A}"
+
+    B: "{caption_B}"
+
+    '
+  representation_site: pre_answer_token
+  layers: all
+conditions:
+  structured_stress_original:
+    enabled: true
+    caption_A: positive
+    caption_B: stress
+  structured_stress_swapped:
+    enabled: true
+    caption_A: stress
+    caption_B: positive
+  preserve_original:
+    enabled: true
+    caption_A: positive
+    caption_B: preserve
+  preserve_swapped:
+    enabled: true
+    caption_A: preserve
+    caption_B: positive
+  lexical_original:
+    enabled: true
+    caption_A: positive
+    caption_B: lexical_control
+    use_sidecar_if_missing: true
+  lexical_swapped:
+    enabled: true
+    caption_A: lexical_control
+    caption_B: positive
+    use_sidecar_if_missing: true
+  random_negative_original:
+    enabled: true
+    caption_A: positive
+    caption_B: random_negative
+    use_sidecar_if_missing: true
+  random_negative_swapped:
+    enabled: true
+    caption_A: random_negative
+    caption_B: positive
+    use_sidecar_if_missing: true
+controls:
+  synthesize_missing_lexical: false
+  lexical_strategy: approved_identity_punctuation_surface
+  synthesize_missing_random_negative: false
+  random_negative_strategy: approved_length_matched_within_source
+layerwise_metrics:
+  compute_activation_norm: true
+  compute_raw_l2: true
+  compute_cosine: true
+  compute_centered_cosine: true
+  compute_delta_norm: true
+  compute_pc1: true
+  compute_participation_ratio: true
+  compute_effective_rank: true
+  compute_k90: true
+  compute_position_balanced_metrics: true
+directional_metrics:
+  enabled: true
+  primary_layers:
+  - auto_peak_layer
+  include_top_k_layers_by_pc1_gap: 5
+  include_top_k_layers_by_rank_drop: 5
+  compute_pc1_directions: true
+  compute_split_half_overlap: true
+  compute_stress_preserve_direction_overlap: true
+  compute_stress_lexical_direction_overlap: true
+  compute_sourcewise_direction_overlap: true
+  compute_stress_type_direction_overlap: true
+  random_direction_baseline: true
+  n_random_directions: 20
+  min_slice_size: 50
+analysis:
+  join_e1_behavior: true
+  primary_behavior_group: strict_correct
+  behavior_groups:
+  - strict_correct
+  - one_side_correct
+  - both_wrong
+  run_layerwise_all_samples: true
+  run_layerwise_correct_only: true
+  run_directional_correct_only: true
+  run_behavior_group_comparison: true
+  run_source_breakdown: true
+  run_stress_type_breakdown: true
+  bootstrap_ci: true
+  bootstrap_samples: 1000
+cache:
+  require_config_hash_match: true
+  write_config_hash_to_metadata: true
+  fail_on_cache_config_mismatch: true
+progress:
+  log_every_prompts: 10
+reports:
+  write_markdown_report: true
+  write_latex_tables: true
+  write_plots: true
+image_resolution:
+  semanticstress_image_roots: []
+  image_roots: []
+  coco_roots: []
+  winoground_roots: []
+  aro_roots: []
+  extra_roots: []
+aaai_public:
+  source: sugarcrepe
+  pooled_across_datasets: false
+  control_audit_method: structural_exact_content_v1
+  independent_human_annotation: false

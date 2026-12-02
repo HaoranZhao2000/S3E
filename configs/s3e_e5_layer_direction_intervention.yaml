@@ -1,0 +1,172 @@
+subset_path: data/s3e/semanticstress_benchmark/s3e_stratified_subset_seed42.jsonl
+e1_behavior_path: outputs/s3e/e1_behavior_baseline/qwen3vl_4b/behavior_normalized.jsonl
+e3_output_dir: outputs/s3e/e3_stress_specificity/qwen3vl_4b
+e4_output_dir: outputs/s3e/e4_layer_direction_structure/qwen3vl_4b
+output_dir: outputs/s3e/e5_layer_direction_intervention/qwen3vl_4b
+seed: 42
+overwrite: false
+
+model:
+  model_alias: qwen3vl_4b
+  adapter_type: generative_mllm
+  model_name_or_path: null
+  device: cuda
+  dtype: bfloat16
+  do_sample: false
+  max_new_tokens: 4
+
+probe:
+  prompt_version: ab_forced_choice_decision_v1
+  template: |
+    Which caption better matches the image? Answer only A or B.
+    A: "{caption_A}"
+    B: "{caption_B}"
+  representation_site: pre_answer_token
+
+samples:
+  primary_group: strict_correct
+  include_groups:
+    - strict_correct
+    - one_side_correct
+    - both_wrong
+  max_samples_per_group:
+    strict_correct: 500
+    one_side_correct: 180
+    both_wrong: 50
+  stratify_by:
+    - source
+    - stress_type
+  fixed_seed: 42
+
+conditions:
+  structured_stress_original:
+    enabled: true
+    caption_A: positive
+    caption_B: stress
+    expected_choice: A
+    expected_semantic_label: positive
+    treat_as_accuracy: true
+  structured_stress_swapped:
+    enabled: true
+    caption_A: stress
+    caption_B: positive
+    expected_choice: B
+    expected_semantic_label: positive
+    treat_as_accuracy: true
+  preserve_original:
+    enabled: true
+    caption_A: positive
+    caption_B: preserve
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  preserve_swapped:
+    enabled: true
+    caption_A: preserve
+    caption_B: positive
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  lexical_original:
+    enabled: true
+    caption_A: positive
+    caption_B: lexical_control
+    use_sidecar_if_missing: true
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+  lexical_swapped:
+    enabled: true
+    caption_A: lexical_control
+    caption_B: positive
+    use_sidecar_if_missing: true
+    expected_choice: null
+    expected_semantic_label: null
+    treat_as_accuracy: false
+
+controls:
+  synthesize_missing_lexical: true
+  lexical_strategy: punctuation_surface
+  synthesize_missing_random_negative: true
+  random_negative_strategy: deterministic_cross_source_derangement
+
+intervention:
+  enabled: true
+  intervention_type: projection_removal
+  batch_size: 4
+  primary_target_layer: 25
+  secondary_target_layers:
+    - 35
+  control_layers:
+    - 0
+    - 10
+    - 20
+  direction_types:
+    - stress_pc1
+    - preserve_pc1
+    - lexical_pc1
+    - random
+  primary_direction: stress_pc1
+  alpha_values:
+    - 0.0
+    - 0.25
+    - 0.5
+    - 1.0
+  formula: h_prime = h - alpha * proj(h, v)
+  apply_to:
+    token_position: pre_answer_token
+    whole_hidden_tensor: false
+  n_random_directions: 5
+  normalize_direction: true
+  preserve_residual_norm: false
+
+metrics:
+  primary_metric: expected_logit_margin_change
+  compute_choice_flip: true
+  compute_expected_logit_margin_change: true
+  compute_A_minus_B_margin_change: true
+  compute_parse_rate: true
+  compute_relative_norm_change: true
+  compute_condition_specific_effect: true
+  compute_selective_damage: true
+  compute_noop_sanity: true
+
+analysis:
+  compare_directions: true
+  compare_layers: true
+  run_correct_only: true
+  run_behavior_group_comparison: true
+  run_source_breakdown: true
+  run_stress_type_breakdown: true
+  bootstrap_ci: true
+  bootstrap_samples: 1000
+
+cache:
+  require_config_hash_match: true
+  write_config_hash_to_metadata: true
+  fail_on_cache_config_mismatch: true
+
+progress:
+  log_every_prompts: 5
+
+reports:
+  write_markdown_report: true
+  write_latex_tables: true
+  write_plots: true
+
+warnings:
+  max_noop_choice_change_rate: 0.02
+  max_noop_margin_change_abs: 1.0e-5
+  max_mean_relative_norm_change: 0.30
+  max_parse_failure_rate: 0.05
+
+image_resolution:
+  # Server overrides can use env vars in YAML, e.g. ${S3E_DATA_ROOT}/coco/val2017.
+  # Source-specific env vars are also supported:
+  # S3E_SEMANTICSTRESS_IMAGE_ROOTS, S3E_COCO_ROOTS, S3E_WINOGROUND_ROOTS, S3E_ARO_ROOTS.
+  semanticstress_image_roots: []
+  image_roots: []
+  coco_roots: []
+  winoground_roots: []
+  aro_roots: []
+  extra_roots: []
