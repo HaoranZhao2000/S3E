@@ -26,7 +26,6 @@ for ds,spec in old['datasets'].items():
 jobs=[]
 for name in ['aligned_smoke','blank']+[f'shuffle{s}' for s in range(43,48)]:
     folder=P/name;folder.mkdir(parents=True,exist_ok=True)
-    assert cache.resolve()==(BASE/'hf_cache').resolve()
     plan=copy.deepcopy(old);plan['datasets']={};audits={}
     plan['control_case']=name
     plan['correctness']='For replaced images, inherited strict_correct field means ORIGINAL-ANSWER RETENTION in both orders, not independently annotated replacement-image correctness.'

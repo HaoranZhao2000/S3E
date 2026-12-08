@@ -1,5 +1,7 @@
 # Code-to-paper map
 
+For the camera-ready additions, see the [follow-up experiment index](EXPERIMENTS.md#follow-up-results).
+
 The table maps each measurement and intervention to its implementation and run command.
 
 | Paper component | Primary implementation | Reproduction entry point |
@@ -41,4 +43,3 @@ required for the shortest headline reproduction path.
 
 All scripts write new outputs under `outputs/`; none modifies the frozen input
 manifests.
-

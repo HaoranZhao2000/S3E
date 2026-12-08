@@ -6,6 +6,8 @@ The reference tables contain measurements from the completed runs. Run the follo
 python release_tools/verify_archived_results.py
 ```
 
+The [validation guide](VALIDATION.md) lists the CPU checks and their scope. See [package contents](CONTENTS.md) for the directory layout.
+
 ## Paper and technical appendix
 
 | Paper result | Implementation | Reference measurements |
@@ -14,9 +16,9 @@ python release_tools/verify_archived_results.py
 | Tables 2–3 and Fig. 3. Semantic subgroups, strict-correct counts, fixed-band means, layer and order intervals | [Paired score exporter](release_tools/compute_public_preserve_anchor_delta_lex.py), [order and size analysis](release_tools/audit_preserve_anchor_order_and_scaling.py) | [Five model–dataset cells and semantic subgroups](expected_results/paper/structural), [order and matched-size results](expected_results/paper/order_scaling) |
 | Fig. 4. Same-image human caption, aligned vs. blank or shuffled images | [Control pipeline](release_tools/run_controls.sh) | [Pairwise matched contrasts and counts](expected_results/paper/image_control_matched_behavior), [human-positive results](expected_results/paper/human_positive) |
 | Fig. 5. Image-disjoint paired residual, matched removal energy and local answer-readout projection | [Held-out and readout pipeline](release_tools/run_pipeline.sh) | [Paired estimates, control contrasts and gradient-axis alignment](expected_results/paper/heldout) |
-| Appendix Fig. 1 and Tables 1–5, 8. Layer signs, within-model effect size, semantic subgroups | [Layerwise figure](release_tools/make_supplement_layerwise_figure.py), [calibration](release_tools/export_effect_size_calibration.py) | [Layer summaries](expected_results/paper/structural), [calibration intervals](expected_results/paper/effect_size_calibration) |
-| Appendix Table 6. One-step logit correctness, all-six slot agreement, margin-gap quartiles and image clustering | [Slot and margin analysis](scripts/audit_text_control_label_margin.py), [robustness analysis](scripts/audit_review_followup_robustness.py) | [Per-model cohorts, correlations, quartiles and direction overlaps](expected_results/paper/sensitivity) |
-| Appendix Tables 7, 9–11. Calibration, matched images, intervention safety and readout controls | [Paired-residual analysis](scripts/audit_paired_residual_e5_full.py), [readout-orthogonal analysis](scripts/run_s3e_e5_local_readout_orthogonal_audit.py) | [Held-out results](expected_results/paper/heldout), [matched image results](expected_results/paper/image_control_matched_behavior) |
+| Technical appendix. Layer signs, within-model effect size, semantic subgroups | [Layerwise figure](release_tools/make_supplement_layerwise_figure.py), [calibration](release_tools/export_effect_size_calibration.py) | [Layer summaries](expected_results/paper/structural), [calibration intervals](expected_results/paper/effect_size_calibration) |
+| Technical appendix. One-step logit correctness, all-six slot agreement, margin-gap quartiles and image clustering | [Slot and margin analysis](scripts/audit_text_control_label_margin.py), [robustness analysis](scripts/audit_review_followup_robustness.py) | [Per-model cohorts, correlations, quartiles and direction overlaps](expected_results/paper/sensitivity) |
+| Technical appendix. Calibration, matched images, intervention safety and readout controls | [Paired-residual analysis](scripts/audit_paired_residual_e5_full.py), [readout-orthogonal analysis](scripts/run_s3e_e5_local_readout_orthogonal_audit.py) | [Held-out results](expected_results/paper/heldout), [matched image results](expected_results/paper/image_control_matched_behavior) |
 | Additional PC1 removal and same-item activation patching | [Held-out PC1 intervention](scripts/run_s3e_e5_heldout_direction_intervention.py), [same-item patching](scripts/run_s3e_same_item_activation_patching.py) | [PC1 results including the failed strict decision on Winoground](expected_results/paper/intervention), [patching contrasts](expected_results/paper/patching) |
 
 Use the [main reproduction guide](REPRODUCING.md) for image preparation and the primary GPU runs. To render Fig. 5 or the layerwise appendix figure from the archived tables:
@@ -40,7 +42,7 @@ python scripts/run_s3e_e5_heldout_direction_intervention.py --config configs/pat
 | Experiment | Implementation | Reference measurements |
 | --- | --- | --- |
 | Cross-dataset replication, one-step logit sensitivity, correctness groups; E6–E8 confidence-only and stress-augmented prediction, conditional option preference and signed correct-answer margin | [Item scores](experiments/behavior/item_scores.py), [prediction and margin analysis](experiments/behavior/margins_and_prediction.py), [image cohorts](experiments/behavior/image_cohort.py) | [Winoground and SugarCrepe tables, including all 7,511 SugarCrepe items for each primary follow-up model](expected_results/followup/behavior) |
-| E9–E10. All-direction projection, five intervention doses and itemwise gradient prediction | [Projected interventions](experiments/projected_controls/run.py), [paired cluster summaries](experiments/projected_controls/summarize.py) | [Dose means, increments, stress-minus-control intervals, movement and prediction errors](expected_results/followup/projected_controls) |
+| All-direction projection and five intervention doses | [Projected interventions](experiments/projected_controls/run.py), [paired cluster summaries](experiments/projected_controls/summarize.py) | [Dose means, increments and stress-minus-control intervals](expected_results/followup/projected_controls) |
 | E11–E12. Five fresh shuffles for Qwen and InternVL; Gemma-3 image controls and unprojected intervention | [Condition construction](experiments/image_controls/prepare.py), [evaluation](experiments/image_controls/run_pipeline.py), [seed and image inference](experiments/image_controls/summarize_images.py) | [Per-seed counts, paired scores and matched effects](expected_results/followup/image_controls) |
 | E13. Discovery-only layer reselection on seeds 43, 44, 45; 16 random directions per split | [Layer selection](experiments/splits/prepare.py), [split interventions](experiments/splits/run.py), [additional random directions](experiments/random16/run.py), [joint bootstrap](experiments/random16/summarize.py) | [Split IDs, layers, dose tables, individual axes and joint intervals](expected_results/followup/splits) |
 | E14–E15. A6000 overhead and identical-caption A/B slot preference | [Original worker](experiments/runtime_slot/worker.py), [same-environment Qwen-8B repeat](experiments/runtime_slot/worker_qwen8.py) | [Timed trials, allocated/reserved memory, offline fit, slot scores and correlations](expected_results/followup/runtime_slot) |
@@ -81,7 +83,10 @@ done
 for plan in E11_qwen3vl_8b E11_internvl3_8b E12_gemma; do
   python experiments/image_controls/run_pipeline.py "outputs/followup/image_controls/${plan}_plan.json"
 done
+python experiments/image_controls/fresh_baseline.py
 ```
+
+The final command reselects Gemma-3 items with a positive freshly computed baseline margin in both orders (463 of 500 in the reported run) and recomputes image-cluster intervals. Compare its CSV with [the reference table](expected_results/followup/image_controls/E12_gemma_full_and_fresh_correct.csv).
 
 **Repeated splits.** Start with the Qwen3-VL-8B SugarCrepe readout run. The preparation step repeats seed 42 as a parity check and writes the new discovery/evaluation IDs. Compute the discovery readout axes before running either intervention. The 16-axis comparison reuses the first three axes from the full split run.
 
