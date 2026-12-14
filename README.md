@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.01531"><img src="https://img.shields.io/badge/arXiv-2612.01531-b31b1b.svg" alt="arXiv abstract"></a>
   <a href="https://arxiv.org/pdf/2612.01531"><img src="https://img.shields.io/badge/Paper-PDF-red.svg" alt="Paper PDF"></a>
+  <a href="assets/technical_appendix.pdf"><img src="https://img.shields.io/badge/Technical_appendix-PDF-blue.svg" alt="Technical appendix PDF"></a>
   <a href="https://github.com/HaoranZhao2000/S3E"><img src="https://img.shields.io/badge/GitHub-Code-black.svg" alt="GitHub repository"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT license for the code"></a>
 </p>
@@ -29,6 +30,8 @@ A skier wears a red jacket. A vision-language model picks the red-jacket caption
   <br>
   <em>The model chooses the red jacket in both orders. S³E tracks the hidden-state shift across layers and tests how much it contributes to the answer margin.</em>
 </p>
+
+The [technical appendix (PDF)](assets/technical_appendix.pdf) describes how we construct the caption controls and compute the fixed-band estimates. It also reports results for each caption order, the number of items retained after image replacement, and the effects of direction removal on held-out images.
 
 ## Reproduce the experiments
 
