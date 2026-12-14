@@ -26,7 +26,7 @@ A skier wears a red jacket. A vision-language model picks the red-jacket caption
 **Structured Semantic Stress Evaluation (S³E)** measures how a false alternative shifts the model's pre-answer hidden state on items it answers correctly in both orders. On SugarCrepe and Winoground, the size of this shift in Qwen3-VL depends on where the correct caption appears. On SugarCrepe, both Qwen3-VL-8B and InternVL3-8B respond more strongly with the matching image than with a blank or shuffled image. Removing the stress direction on held-out images reduces the margin between the correct and incorrect answer logits.
 
 <p align="center">
-  <img src="assets/teaser.png" width="100%" alt="A skier in a red jacket, the two caption orders, and the hidden-state, image-control and intervention tests used to study the model's choice.">
+  <img src="assets/teaser.png" width="100%" alt="The model picks the red-jacket caption in both orders. The lower-left quadrant, Latent Sensitivity, shows a correct choice with a stress-sensitive hidden state.">
   <br>
   <em>The model chooses the red jacket in both orders. S³E tracks the hidden-state shift across layers and tests how much it contributes to the answer margin.</em>
 </p>
